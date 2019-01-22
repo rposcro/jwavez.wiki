@@ -26,3 +26,14 @@ If you need options specific to any command available, type:
 Sample command to learn dongle capabilities:
 
 `jwz info -d /dev/cu.usbmodem1421`
+
+## Command Usages
+### Include new slave device
+1. Connect dongle device into your laptop, find out what the device path is.
+1. Order the device to start inclusion process (in example below dongle is `/dev/cu.usbmodem1421`, and timeout `60` seconds):  
+`jwz inclusion -d /dev/cu.usbmodem1421 -t 60000`  
+1. Activate inclusion on the slave device to be included.
+1. Wait `jwz` to confirm success and display new node's details.
+
+### 
+
