@@ -27,7 +27,7 @@ Sample command to learn dongle capabilities:
 
 `jwz info -d /dev/cu.usbmodem1421`
 
-## Command Usages
+## Sample Useful Usages
 ### Include new slave device
 1. Connect dongle device into your laptop, find out what the device path is.
 1. Order the device to start inclusion process (in example below dongle is `/dev/cu.usbmodem1421`, and timeout `60` seconds):  
@@ -35,5 +35,27 @@ Sample command to learn dongle capabilities:
 1. Activate inclusion on the slave device to be included.
 1. Wait `jwz` to confirm success and display new node's details.
 
-### 
+### Include dongle as secondary SIS controller
+This is a scenario when you want one chosen dongle to serve as primary SUC (static) controller. In such configuration SUC dongle serves as stationary interface for host based controller application, while secondary one will be remore and used for network management like adding new nodes, checking network health, etc. Secondary dongle inclusion is done by activating learn mode on it.
+1. Connect both dongles in to your laptop and learn their system decive path. Let's say dongle dedicated as SUC is `/dev/cu.usbmodem1411`, and secondary one `/dev/cu.usbmodem1421`.
+1. Set up primary dongle as SUC:  
+`jwz suc -d /dev/cu.usbmodem1411 -st`  
+1. It's good to confirm success so:  
+`jwz info -d /dev/cu.usbmodem1411`
+1. Now it's time for connecting secondary into primary's network. This step and the very next one have be executed without significant delay, first run:  
+`jwz inclusion -d /dev/cu.usbmodem1411 -t 60000`  
+1. And quickly:  
+`jwz learn -d /dev/cu.usbmodem1421 -t 5000 -s`  
+1. Check info on the secondary dongle:  
+`jwz info -d /dev/cu.usbmodem1421`
+1. Checkout points for secondary:
+   * Network id should match SUC's network id
+   * Is secondary flag says `false`
+   * SUC flag says `false`
+   * SIS flag says `true`
+   * SUC node id is `0x01`
 
+### Reset dongle to factory defaults
+**Note! Be careful with this**, thing no twice but even ten times before doing it. If you reset dongle used as the primary controller, your entire network will has to be reconfigured. On the other hand, it can be very useful command, when you learn or try different options at the very initial stage of your new network setup.  
+Mandatory option `-iamsure` is enforced in order to limit possiblity of accidental damage:
+`jwz purge -d /dev/cu.usbmodem1421 -iamsure`
