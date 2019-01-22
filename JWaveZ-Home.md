@@ -9,7 +9,7 @@ Core module which defines core ZWave device and command classes, provides means 
 Provides serial communication with USB dongles. Still very experimental, very first attempt to cover the area, many problems have arisen when writing and using this code. It is planned to rewrite it completely as a new module, however the intention is not to replace it completely. The module like is shaped today opens really nice opportunities for serial zwave communication details. It is good enough for simple single operation runs, used by CLI Network Tool to provide basic ZWave network management. Check below. 
 
 ## jwavez-net-tool
-Command line tool to manage ZWave network nodes. Separate documentation page with examples is here:  
+Command line tool to manage ZWave network nodes. Separate documentation page with examples is here: [[JWaveZ CLI Network Tool|JWaveZ CLI Network Tool]]
 
 ## jwavez-examples
 Just snippets of code to show, test, and check how the code really works. It's doubtful to actively continue development here as the network tool module is taking precendence over it. Possibly to be removed in the future when it becomes too absorbing to keep it up to dated.
