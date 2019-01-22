@@ -37,7 +37,7 @@ Sample command to learn dongle capabilities:
 
 ### Include dongle as secondary SIS controller
 This is a scenario when you want one chosen dongle to serve as primary SUC (static) controller. In such configuration SUC dongle serves as stationary interface for host based controller application, while secondary one will be remore and used for network management like adding new nodes, checking network health, etc. Secondary dongle inclusion is done by activating learn mode on it.
-1. Connect both dongles in to your laptop and learn their system decive path. Let's say dongle dedicated as SUC is `/dev/cu.usbmodem1411`, and secondary one `/dev/cu.usbmodem1421`.
+1. Connect both dongles in to your laptop and learn their system decive path. Let's say dongle dedicated to become a SUC is `/dev/cu.usbmodem1411`, and secondary one is `/dev/cu.usbmodem1421`.
 1. Set up primary dongle as SUC:  
 `jwz suc -d /dev/cu.usbmodem1411 -st`  
 1. It's good to confirm success so:  
@@ -57,5 +57,5 @@ This is a scenario when you want one chosen dongle to serve as primary SUC (stat
 
 ### Reset dongle to factory defaults
 **Note! Be careful with this**, thing no twice but even ten times before doing it. If you reset dongle used as the primary controller, your entire network will has to be reconfigured. On the other hand, it can be very useful command, when you learn or try different options at the very initial stage of your new network setup.  
-Mandatory option `-iamsure` is enforced in order to limit possiblity of accidental damage:
-`jwz purge -d /dev/cu.usbmodem1421 -iamsure`
+Mandatory option `-iamsure` is enforced in order to limit possiblity of accidental damage:  
+     `jwz purge -d /dev/cu.usbmodem1421 -iamsure`
