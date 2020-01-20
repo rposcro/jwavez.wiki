@@ -1,5 +1,5 @@
 # Welcome to JWaveZ Bundle
-There were two reasons for starting up the project, and the primary one is general technology exploration. Another motivation was an idea to have pure Java library, rather than expanded controller host application. Af for today, the main idea is to have a package which can be simply used as part of any bigger idea or solution. JWaveZ is still in its early stage where different options for further development directions are evaluated, I'm hopping to have the final shape established by the end of Q1. If you find the project promising enough, you're more than welcome to join this initiative.
+There were two reasons for starting up the project, one is general technology exploration, and another to create pure ZWave Java library. As for today, the main idea is to have a package which can be simply used as part of any bigger idea or solution. If you find the project promising enough, you're more than welcome to join this initiative.
 
 ## Modules
 ## jwavez-core
