@@ -9,17 +9,17 @@ There is no actual installation process, when downloaded, simply untar package w
 
 `tar -xf jwz.tar.gz`  
 
-jwz directory will be extracted which contains:
+jwz directory should contain:
 * `jwavez-net-tools.jar`    tool binaries with dependencies
 * `jwz`   regular run mode of the cli network tool 
 * `jwzd`   same as `jwz` but runs the cli network tool in debug (verbose) mode
 
 ## Running
-There is nothing special about running the tool, in order to learn its usage, simply type:
+To print usage page, simply type:
 
 `jwz`
 
-If you need options specific to any command available, type:
+If you need a help on options specific to any command available, type:
 
 `jwz help <command>`
 
@@ -30,9 +30,9 @@ Sample command to learn dongle capabilities:
 ## Sample Useful Usages
 ### Include new slave device
 1. Connect dongle device into your laptop, find out what the device path is.
-1. Order the device to start inclusion process (in example below dongle is `/dev/cu.usbmodem1421`, and timeout `60` seconds):  
+1. Order the device to start inclusion process (dongle device used in the example is `/dev/cu.usbmodem1421`,  timeout `60` seconds):  
 `jwz inclusion -d /dev/cu.usbmodem1421 -t 60000`  
-1. Activate inclusion on the slave device to be included.
+1. Activate inclusion on slave device to be included. Information on how to activate inclusion process on your slave device should be provided in user guide.
 1. Wait `jwz` to confirm success and display new node's details.
 
 ### Include dongle as secondary SIS controller
@@ -57,5 +57,5 @@ This is a scenario when you want one chosen dongle to serve as primary SUC (stat
 
 ### Reset dongle to factory defaults
 **Note! Be careful with this**, think not twice, but even ten times before doing it! If you reset dongle used as the primary controller, your entire network will has to be reconfigured. On the other hand, it can be very useful command, when you learn or try different options at the very initial stage of your new network setup.  
-Mandatory option `-iamsure` is enforced in order to limit possiblity of accidental damage:  
+Mandatory option `-iamsure` is enforced in order to limit possibility of accidental damage:  
 `jwz purge -d /dev/cu.usbmodem1421 -iamsure`
