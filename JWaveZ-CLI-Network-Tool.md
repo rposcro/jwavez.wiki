@@ -11,7 +11,7 @@ There is no actual installation process, when downloaded, simply untar package w
 
 jwz directory should contain:
 * `jwavez-net-tools.jar`    tool binaries with dependencies
-* `jwz`   regular run mode of the cli network tool 
+* `jwz`   regular run script of the cli network tool 
 * `jwzd`   same as `jwz` but runs the cli network tool in debug (verbose) mode
 
 ## Running
@@ -30,10 +30,10 @@ Sample command to learn dongle capabilities:
 ## Sample Useful Usages
 ### Include new slave device
 1. Connect dongle device into your laptop, find out what the device path is.
-1. Order the device to start inclusion process (dongle device used in the example is `/dev/cu.usbmodem1421`,  timeout `60` seconds):  
+1. Order your dongle to start inclusion process (dongle device used in this example is `/dev/cu.usbmodem1421`,  timeout `60` seconds):  
 `jwz inclusion -d /dev/cu.usbmodem1421 -t 60000`  
-1. Activate inclusion on slave device to be included. Information on how to activate inclusion process on your slave device should be provided in user guide.
-1. Wait `jwz` to confirm success and display new node's details.
+1. Activate inclusion on your slave device, check users guide of the device for details, different devices and manufactures use different pairing activation actions. It may be dedicated button, power on/off sequence, etc.
+1. Wait `jwz` to confirm success and to display new node's details.
 
 ### Include dongle as secondary SIS controller
 This is a scenario when you want one chosen dongle to serve as primary SUC (static) controller. In such configuration SUC dongle serves as stationary interface for host based controller application, while secondary will be remote and used for network management like adding new nodes, checking network health, etc. Unlike primary, secondary dongle doesn't need to be active all the time, just when it is necessary. Secondary dongle inclusion is done by activating learn mode on it.
