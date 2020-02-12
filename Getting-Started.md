@@ -12,7 +12,7 @@ Below is serial data frame with serial command involving dongle only
 Next is serial data frame with ‘Send Data’ command wrapping a command to be delivered to a node on network
 [[images/serial-api-sof-to-node.png]]
 
-This serial data frame carries ‘Application Handler Update’ command wrapping a command incoming from a node on network
+And below serial frame of ‘Application Command Handler’ command wrapping node command incoming from a device on network
 [[images/serial-api-sof-from-node.png]]
 
 
