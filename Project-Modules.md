@@ -1,7 +1,5 @@
-# Welcome to JWaveZ Bundle
-There were two reasons for starting up the project, one is general technology exploration, and another to create pure ZWave Java library. As for today, the main idea is to have a package which can be simply used as part of any bigger idea or solution. If you find the project promising enough, you're more than welcome to join this initiative.
+JWaveZ library consists of couple of modules as below.
 
-## Modules
 ## jwavez-core
 Core module which defines core ZWave device and command classes, provides means for command payload construction, identification and parsing.
 
