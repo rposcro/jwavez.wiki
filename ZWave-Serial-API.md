@@ -1,7 +1,20 @@
-## Serial vs Core API
-Z-wave protocol is radio communication protocol between automation devices (nodes) in a network. There are many different command classes like alarms, switch actions, scene activation, node associations, etc, JWaveZ Core API was created to support command exchange between dongle z-wave controller and other devices on a network.
+## Z-Wave Network
+Set of Z-Wave devices (nodes) configured to communicate within same domain, are considered to form a Z-Wave network. At the highest level, devices within network are categorised as slaves and controllers. First group includes sensors, buttons, switches, etc., while controllers are central point of each Z-Wave network holding information about other nodes, know how to route messages, keep network configuration, etc. Controllers may be complex devices integrated with user friendly interface like tablets, or so called **dongles’**, usually small USB devices acting as a gateway between Z-Wave network and host PC. 
 
-There are many different z-wave dedicated controllers on the market, most of them are offered as integrated tablet like devices controlling z-wave network with user friendly interfaces. This is enough for regular users not looking for self developed PC based applications. For those interested in 3rd party controller applications run on PC (like broadly known openHAB), it is necessary to use a gateway to enable z-wave communication from/to the PC host. Extension devices like this provide controller's functionality which is available for host applications, they are called **dongles**. Dongles usually look like pendrive and communicate with host PC using USB ports, this is where serial z-wave protocol is necessary. Despite the fact that there are certain similarities, there is clear distinction between serial and core z-wave APIs, first is used between host PC and dongle, while second when nodes in network communicate between each other. Serial API defines multiple commands, some of them are used to manipulate dongle device itself, and others to wrap z-wave core commands to be delivered to another device on the network.
+Z-Wave as such is a radio based communication protocol between automation devices (nodes) in common network. Node devices communicate with each other using Z-Wave commands defined as part of the protocol specification. Communication commands between nodes (here in the library referred as core commands) should be explicitly distinguished from Serial API commands, these ones are designed to be exchanged between Z-Wave dongle device and host PC as described below. Dongle is controller device which JWaveZ library is dedicated for, necessary when automation controller functionality is provided by PC hosted application like OpenHAB or similiar.  	
+
+## Z-Wave (Core) API vs Serial API
+When reading less or more official documentation, or checking on some open source projects code, it can be often overlooked that Serial API command is something completely different than commands designed for nodes communication. In practice, Z-Wave network can exist without Serial API, integrated controllers together with paired slave devices can communicate over radio frequencies using core Z-Wave commands only (JWaveZ abstracts it in jwavez-core module). When it comes to involve self-developed or another 3rd paty PC application, it’s necessary to involve a kind of gateway between the application and Z-Wave network. The gateway takes form of dongle device mentioned before, and here is where Serial API becomes unavoidable, it defines communication on serial RxTx level. Serial API specifies frame structure exchanged between host PC and dongle. In particular serial data frame (SOF) carries serial commands from host to dongle or opposite direction. Some of the commands are actions to be executed on the dongle device itself, while others are used to wraps Z-Wave node commands to be passed from PC application to a node on network, or opposite direction. Similarly like lower level OSI stack protocols wrap other protocols of higher level.
+
+Below is serial data frame with serial command involving dongle only
+[[images/serial-api-sof-dongle.png]]
+
+Next is serial data frame with ‘Send Data’ command wrapping a command to be delivered to a node on network
+[[images/serial-api-sof-to-node.png]]
+
+This serial data frame carries ‘Application Handler Update’ command wrapping a command incoming from a node on network
+[[images/serial-api-sof-from-node.png]]
+
 
 ## Serial Communication
 ### Frames
@@ -22,12 +35,6 @@ Serial JWaveZ library covers multiple but not all serial commands, check these p
 `com.rposcro.jwavez.serial.frames.requests`
 `com.rposcro.jwavez.serial.frames.responses`
 `com.rposcro.jwavez.serial.frames.callbacks`
-
-### Serial API vs Actual Z-Wave Commands
-When reading less or more official documentations, or some open source projects code, it can be overlooked that Serial API command is something completely different than Z-Wave Node Communication Command. In practice, Z-Wave network can exist without Serial API, integrated controllers together with paired device nodes can communicate over radio frequencies using core Z-Wave commands exclusively (JWaveZ abstracts it in jwavez-core module). When it comes to involve self-developed or another PC application, it requires a kind of gateway between the application and Z-Wave network, this is dongle device mentioned before, and here is where Serial API becomes unavoidable. It defines communication on serial RxTx level. Serial specification defines frame shapes only transported between host PC and dongle. Serial data frame (SOF) carries serial commands between host and dongle, and some of them wraps core Z-Wave commands to or from nodes on the network. It can be compared to well known OSI protocol stack.
-
-Below is serial data frame with serial command involving dongle only
-[[images/serial-api-sof-dongle.png]]
 
 ### Controllers
 Actual communication flow is executed by `RxTXRouter`, however for majority of cases it is enough to make use of easier controller approach. There are two controllers currently available:
