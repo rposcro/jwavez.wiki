@@ -1,1 +1,2 @@
-Welcome to the jwavez wiki!
+
+[[Getting-Familiar-with-Z-Wave]]
