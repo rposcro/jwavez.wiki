@@ -15,7 +15,6 @@ Next is serial data frame with ‘Send Data’ command wrapping a command to be 
 And below serial frame of ‘Application Command Handler’ command wrapping node command incoming from a device on network
 [[images/serial-api-sof-from-node.png]]
 
-
 ## Serial Communication
 ### Frames
 This is beyond the scope of this document to describe serial API in deep details, however some basic information need to be introduced before usage examples are presented. 
@@ -36,3 +35,23 @@ Serial JWaveZ library covers multiple but not all serial commands, check these p
 `com.rposcro.jwavez.serial.frames.requests`
 `com.rposcro.jwavez.serial.frames.responses`
 `com.rposcro.jwavez.serial.frames.callbacks`
+
+## Application Communication
+### Devices
+Devices, aka nodes which make up a ZWave application infrastructure, communicate between each other using so called Application Commands, they are used for building node communication layer of ZWave infrastructure. There is variety of available functionalities served by devices, ZWave specification classifies them on three levels of device classes:
+* Basic Device Class
+* Generic Device Class
+* Specific Device Class
+Depending on class specification, there are obligatory commands and behaviours which have to be handled by a device. Some additional features may be served optionally. Each device class has its own 8-bit numeric code.
+
+### Commands Classification
+Application commands are classified by different criteria as described below:
+
+#### Command Class
+Command Class classification describes functional area of a set of commands. For example it can be Configuration Command, Colour Switch Command, Binary Switch Command, etc. Each command class has its own 8-bit numeric code.
+
+#### Command Direction
+Looking from a controller's perspective, there are:
+* Controlled Commands, which are sent from controller to another node
+* Supported Commands, which are delivered from a node on the network to the controller
+Considering different communication scenarios, some supported commands are responses to requesting controlled command, while others are sent upon an event detected by device on the network (for example scene activation command)
