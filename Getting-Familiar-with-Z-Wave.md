@@ -52,6 +52,5 @@ Command Class classification describes functional area of a set of commands. For
 
 #### Command Direction
 Looking from a controller's perspective, there are:
-* Controlled Commands, which are sent from controller to another node
-* Supported Commands, which are delivered from a node on the network to the controller
-Considering different communication scenarios, some supported commands are responses to requesting controlled command, while others are sent upon an event detected by device on the network (for example scene activation command)
+* _Controlled Commands_, which are sent from controller to another node
+* _Supported Commands_, which are delivered from a node on the network to the controller. Considering different communication scenarios, some supported commands are responses to requesting controlled command, while others are sent upon an event detected by device on the network (for example scene activation command)
