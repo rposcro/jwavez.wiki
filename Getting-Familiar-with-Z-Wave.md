@@ -47,10 +47,16 @@ Depending on class specification, there are obligatory commands and behaviours w
 ### Commands Classification
 Application commands are classified by different criteria as described below:
 
-#### Command Class
-Command Class classification describes functional area of a set of commands. For example it can be Configuration Command, Colour Switch Command, Binary Switch Command, etc. Each command class has its own 8-bit numeric code.
-
 #### Command Direction
 Looking from a controller's perspective, there are:
 * _Controlled Commands_, which are sent from controller to another node
-* _Supported Commands_, which are delivered from a node on the network to the controller. Considering different communication scenarios, some supported commands are responses to requesting controlled command, while others are sent upon an event detected by device on the network (for example scene activation command)
+* _Supported Commands_, which are delivered from a node on the network to the controller. Considering different communication scenarios, some supported commands are responses to requesting controlled commands, while others are sent upon an event detected by device on the network (for example scene activation command)
+
+#### Command Class
+Command Class classification describes functional area of a set of commands. For example it can be Configuration Command, Colour Switch Command, Binary Switch Command, etc. Each command class has its own 8-bit numeric code.
+
+#### Command Type
+Command Type introduces more granulity of classification to Command Classes, by itself it defines functional area of a command as well as its direction. For example, Binary Switch Command class version 1 specifies three command types: 
+* Switch Read (controlled command)
+* Switch Set (controller command)
+* Switch Report (supported command)
