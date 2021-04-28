@@ -25,12 +25,13 @@ Although not formally defined by z-wave standard, JWaveZ implementation adapts i
 * **Response** Frame which is always a response to prior request frame. Usually carries request execution status, often other useful information.
 * **Callback** In some cases action requested takes time to complete, in such scenarios upon receiving request, receiver answers immediately with confirmation response, and only when operation is eventually completed, callback frame is sent to communication originator.
 
-### Commands
+### Serial API Commands
+Note! *Serial API Command* is a concept different than *ZWave Command*, they are commands exchanged between application and dongle over serial communication.
 Depending on action command requested there are some typical communication scenarios possible:
 * Host sends request frame to dongle, dongle answers with response frame.
 * Host sends request frame to dongle, dongle answers with response frame, but after requested action is executed, dongle comes back with a callback frame.
 * Dongle sends request frame triggered by communication received from other nodes on network.
-Serial JWaveZ library covers multiple but not all serial commands, check these packages to find more on supported commands:
+Serial JWaveZ library covers multiple but not all serial commands, check these packages to find out more on supported serial commands:
 
 `com.rposcro.jwavez.serial.frames.requests`
 `com.rposcro.jwavez.serial.frames.responses`
