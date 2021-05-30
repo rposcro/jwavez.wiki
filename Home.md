@@ -1,9 +1,21 @@
-This repository is pure Java based Z-Wave library.
+# Memo
+JWaveZ project is a java based library to support Z-Wave controller applications run on PC host machines. If these are your first steps in the Z-Wave world, I sincerely recommend starting with introduction to the technology: [[Getting Familiar with Z-Wave|Getting-Familiar-with-Z-Wave]]
 
-If these are your first steps in the world of Z-Wave, I recommend starting with this introduction: [[Getting Familiar with Z-Wave|Getting-Familiar-with-Z-Wave]]
+# Project Structure
+The project is organised in modules:
 
-Library structure and user guides:
-* [[Project Modules|Project-Modules]]
+## jwavez-core
+Core module which defines core ZWave device and command classes, provides means for command payload construction, identification and parsing.
+
+## jwavez-serial
+Provides serial communication with USB dongles. Using serial protocol commands, it is possible to control dongle itself, or send commands to other devices on the network using dongle as your ZWave gateway.
+  
+## jwavez-net-tool
+Command line tool to manage ZWave network nodes. Separate documentation page with examples is here: [[JWaveZ CLI Network Tool|JWaveZ CLI Network Tool]]
+
+## jwavez-examples
+Just snippets of code to show, test, and check how the code really works. It's doubtful to actively continue development here as the network tool module is taking precendence over it. Possibly to be removed in the future when it becomes too absorbing to keep it up to dated.
+
+# Wiki Content
 * [[User Guide|User-Guide]]
-
-Dongle/network administration tool documentation is [[here|JWaveZ-CLI-Network-Tool]]
+* [[Dongle/network administration tool documentation|JWaveZ-CLI-Network-Tool]]
