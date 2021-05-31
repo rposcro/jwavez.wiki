@@ -1,9 +1,26 @@
+- [Introduction](#introduction)
+- [Concepts](#concepts)
+    + [Serial Port](#serial-port)
+    + [RxTxRouter](#rxtxrouter)
+    + [Flow Controller](#flow-controller)
+    + [Handlers](#handlers)
+    + [Interceptors](#interceptors)
+- [Scenario Flows](#scenario-flows)
+    + [Request - Response Flow](#request---response-flow)
+    + [Request - Response - Callback Flow](#request---response---callback-flow)
+    + [Unsolicited Callback Flow](#unsolicited-callback-flow)
+    + [Network Management Flows](#network-management-flows)
+- [Frame Data Model](#frame-data-model)
+  * [Data Transmission](#data-transmission)
+  * [Data Receiving](#data-receiving)
+- [Controllers](#controllers)
+
 ## Introduction
 Although JWaveZ Core Module abstracts the actual Z-Wave network layer, probably Serial API Module is the one where the documentation focus is most important when it comes to development of PC based controller applications. Serial communication is unavoidable channel between Java based application and Z-Wave network. This is where this document is mostly focused on.
 
 It is recommended to get familiar with [[Z-Wave protocol guide|Getting-Familiar-with-Z-Wave]] before continuing further on this guide. Some concepts and terminologies referred in this document are explained there.
 
-## Terminology
+## Concepts
 Some terms and ideas used for naming concepts and classes in the Serial API Module are introduced and explained in this section.
 
 #### Serial Port
@@ -25,6 +42,33 @@ Upon receiving inbound frame from dongle, RxTxRouter recognises frame type to be
 
 #### Interceptors
 If more sophisticated frame event handling is necessary, flow controllers or router can be given specialised interceptable handlers. they simply distribute received frame data to multiple registered interceptors.
+
+Picture below presents the idea of frame data routing
+
+[[images/flow-package-routing.svg]]
+
+## Scenario Flows
+Scenario flows should be considered as a group of related request, response and callback frames sent to and from dongle device. JWaveZ library assumes scenarios are atomic, two simultaneous flows cannot be executed at the same time, and it is believed that original Z-Wave Serial API specification assumes the same. Depending on scenario purpose, flows can include different sets of frames, most typical scenario types are presented in this section.
+
+#### Request - Response Flow
+This kind of flow is used for serial commands manipulating dongle state, configuration or behaviour. Sample scenario is MemoryGetId command to obtain registered nodes list from dongle. Simply, request frame orders the list and response frame returns expected information.
+
+[[images/flow-req-res.svg]]
+
+#### Request - Response - Callback Flow
+This scenario covers situation when dongle does not have instant result information, it requires some additional action to proceed with. Upon receiving request, dongle immediately returns response frame with information whether request is accepted or not. Only when requested action is completed, dongle sends subsequent callback frame with the operation result. 
+Sample scenario like this is `SendData` serial command which does not refer to dongle's internal state or configuration, the actual action requested is to send embedded Z-Wave core command to a node on the network. Callback frame in this flow informs about delivery status whether it is successful or failed. Note! Some Z-Wave commands are requests for node reports, but expected data is not received within the same flow. Reports are delivered as part of separate Unsolicited Callback Flow described below. It is up to solution application to build higher level transaction as expected.
+
+[[images/flow-req-res-cbk.svg]]
+
+#### Unsolicited Callback Flow
+Typical for scenarios where nodes on network send reports, alerts or event notifications to host application. Dongle uses `ApplcationCommandHandler` serial command to wrap incoming supported Z-Wave command and deliver it as unsolicited callback frame to host application.
+
+[[images/flow-unsolicited-cbk.svg]]
+
+#### Network Management Flows
+
+[[images/flow-net-mgmt.svg]]
 
 ## Frame Data Model
 As a prerequisite for further reading it's useful to understand frame data model and its mutation when package is passed and processed up- and down the communication stream. For many different reasons including performance, memory consumption and eagerness for lightweight code base, JWaveZ provides capability for controllers code to deal with raw data structures as well as with a higher level form of class instances.
