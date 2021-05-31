@@ -1,3 +1,16 @@
+## Introduction
+Although JWaveZ Core Module abstracts the actual Z-Wave network layer, probably Serial API Module is the one where the documentation focus is most important when it comes to development of PC based controller applications. Serial communication is unavoidable channel between Java based application and Z-Wave network. This is where this document is mostly focused on.
+
+## Terminology
+Before reading further on the document, some terms and ideas need to be introduced and explained.
+
+### Serial Port
+Abstracts hardware serial port where dongle device should be connected to, doubtful is that there is something different than USB port behind it.
+
+### RxTxRouter
+In general implements Z-Wave Serial API communication protocol layer. Provides frame routing logic, ensures every byte of request frame is sent by serial port, but also receives responses, confirmation and error frames. Router doesn't interfere in serial frame payload, ensures serial communication layer only.
+
+
 ## Frame Data Model
 As a prerequisite for further reading it's useful to understand frame data model and its mutation when package is passed and processed up- and down the communication stream. For many different reasons including performance, memory consumption and eagerness for lightweight code base, JWaveZ provides capability for controllers code to deal with raw data structures as well as with a higher level form of class instances.
 In very low level basics all the serial communication utilises well known java.io streams, meaning byte after byte is read or written. Therefore serial router code operates on frame data cached in byte arrays (byte[])
