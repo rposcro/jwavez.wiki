@@ -1,10 +1,10 @@
 ## Z-Wave Network
-Set of Z-Wave devices (nodes) configured to communicate within same domain, are considered to form a Z-Wave network. At the highest level, devices within network are categorised as slaves or controllers. Slave devices includes sensors, buttons, switches, etc., while controllers are central point of each Z-Wave network holding information about other nodes, know how to route messages, keep network configuration, etc. Controllers may be complex devices integrated with user friendly interface like tablets, or so called **dongles**, usually small USB devices acting as a gateway between Z-Wave network and host PC. 
+Z-Wave network is formed of a set of devices (nodes) configured to communicate within same Z-Wave domain. At the highest level, devices within the network are categorised as slaves or controllers. Slave category include devices like sensors, buttons, switches, etc., while controllers are the central point of each Z-Wave network holding information about other nodes, know how to route messages, keep network configuration, etc. Controller may be a complex device integrated with user friendly interface like tablets, or so called **dongle**, usually small USB device acting as a gateway between Z-Wave network and host PC running controller application. 
 
-Z-Wave as such is a radio based communication protocol between automation devices (nodes) in common network. Node devices talk to each other using Z-Wave commands defined as part of this protocol's specification. Commands exchanged between nodes (here in the library referred as core commands) should be explicitly distinguished from Serial API commands, these ones are designed to be sent between Z-Wave dongle device and host PC as described below. Dongle is a kind of controller device where JWaveZ library is dedicated for, necessary where automation functionality is to be provided by PC hosted application like OpenHAB or similar.  	
+Z-Wave as such is a radio based communication protocol between automation devices (nodes) in common network. Node devices talk to each other using Z-Wave commands defined as part of this protocol's specification. Commands exchanged between nodes (here in the library referred as core commands) should be explicitly distinguished from Serial API commands, these ones are designed to be a serial communication level between Z-Wave dongle and host PC as described below. This library is dedicated for PC based controller applications using Java runtime environment and dongle hardware as a gateway to Z-Wave network. It doesn't provide rich controller functionality, just an integration layer which could be useful for automation systems like OpenHAB or similar.
 
 ## Z-Wave (Core) API vs Serial API
-When reading less or more official documentation, or checking on some open source projects code, it can be often overlooked that Serial API command is something completely different than commands designed for nodes conversations. In practice, Z-Wave network can exist without Serial API, integrated controllers with their paired slave devices can communicate over radio frequencies using core Z-Wave commands only (JWaveZ abstracts it in jwavez-core module). When it comes to involve self-developed or another 3rd party PC application, it’s necessary to involve a kind of gateway between the application and Z-Wave network. The gateway takes a form of dongle device mentioned before, and here is where Serial API becomes unavoidable, it defines communication on serial RxTx level. Serial API specifies frame structure exchanged between host PC and dongle. In particular serial data frame (SOF) carries serial commands from host to dongle or opposite direction. Some of the serial commands are actions to be executed on the dongle device itself, while others are used to wrap Z-Wave node commands to be passed from PC application to a node on network, or opposite direction. Similarly like lower level OSI stack protocols wrap other protocols of higher level.
+When reading less or more official documentation, or checking on some open source projects code, it can be easily overlooked that Serial API command is something completely different than commands designed for nodes conversations. In practice, Z-Wave network can exist without Serial API, integrated controllers with their paired slave devices can communicate over radio frequencies using core Z-Wave commands only (JWaveZ abstracts it in jwavez-core module). When it comes to involve self-developed or another 3rd party PC application, it’s necessary to involve a kind of gateway between the application and Z-Wave network. The gateway takes a form of dongle device mentioned before, and here is where Serial API becomes unavoidable, it defines communication on serial RxTx level. Serial API specifies frame structure exchanged between host PC and dongle. In particular serial data frame (SOF) carries serial commands from host to dongle or opposite direction. Some of the serial commands are actions to be executed on the dongle device itself, while others are used to wrap Z-Wave node commands to be passed from PC application to a node on network, or opposite direction. Similarly like lower level OSI stack protocols wrap other protocols of higher level.
 
 Below is serial data frame with serial command involving dongle only
 [[images/serial-api-sof-dongle.png]]
@@ -15,7 +15,6 @@ Next is serial data frame with ‘Send Data’ command wrapping a command to be 
 And below serial frame of ‘Application Command Handler’ command wrapping node command incoming from a device on network
 [[images/serial-api-sof-from-node.png]]
 
-
 ## Serial Communication
 ### Frames
 This is beyond the scope of this document to describe serial API in deep details, however some basic information need to be introduced before usage examples are presented. 
@@ -25,13 +24,39 @@ Although not formally defined by z-wave standard, JWaveZ implementation adapts i
 * **Response** Frame which is always a response to prior request frame. Usually carries request execution status, often other useful information.
 * **Callback** In some cases action requested takes time to complete, in such scenarios upon receiving request, receiver answers immediately with confirmation response, and only when operation is eventually completed, callback frame is sent to communication originator.
 
-### Commands
+### Serial API Commands
+Note! *Serial API Command* is a concept different than *ZWave Command*, they are commands exchanged between application and dongle over serial communication.
 Depending on action command requested there are some typical communication scenarios possible:
 * Host sends request frame to dongle, dongle answers with response frame.
 * Host sends request frame to dongle, dongle answers with response frame, but after requested action is executed, dongle comes back with a callback frame.
 * Dongle sends request frame triggered by communication received from other nodes on network.
-Serial JWaveZ library covers multiple but not all serial commands, check these packages to find more on supported commands:
+Serial JWaveZ library covers multiple but not all serial commands, check these packages to find out more on supported serial commands:
 
 `com.rposcro.jwavez.serial.frames.requests`
 `com.rposcro.jwavez.serial.frames.responses`
 `com.rposcro.jwavez.serial.frames.callbacks`
+
+## Application Communication
+### Devices
+Devices, aka nodes which make up a ZWave application infrastructure, communicate between each other using so called Application Commands, they are used for building node communication layer of ZWave infrastructure. There is variety of available functionalities served by devices, ZWave specification classifies them on three levels of device classes:
+* Basic Device Class
+* Generic Device Class
+* Specific Device Class
+Depending on class specification, there are obligatory commands and behaviours which have to be handled by a device. Some additional features may be served optionally. Each device class has its own 8-bit numeric code.
+
+### Commands Classification
+Application commands are classified by different criteria as described below:
+
+#### Command Direction
+Looking from a controller's perspective, there are:
+* _Controlled Commands_, which are sent from controller to another node
+* _Supported Commands_, which are delivered from a node on the network to the controller. Considering different communication scenarios, some supported commands are responses to requesting controlled commands, while others are sent upon an event detected by device on the network (for example scene activation command)
+
+#### Command Class
+Command Class classification describes functional area of a set of commands. For example it can be Configuration Command, Colour Switch Command, Binary Switch Command, etc. Each command class has its own 8-bit numeric code.
+
+#### Command Type
+Command Type introduces more granulity of classification to Command Classes, by itself it defines functional area of a command as well as its direction. For example, Binary Switch Command class version 1 specifies three command types: 
+* Switch Read (controlled command)
+* Switch Set (controller command)
+* Switch Report (supported command)
