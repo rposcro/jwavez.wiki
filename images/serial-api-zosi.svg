@@ -6,7 +6,7 @@
    text-rendering="auto"
    stroke="#000000"
    stroke-linecap="square"
-   width="510.51379"
+   width="510.50671"
    stroke-miterlimit="10"
    shape-rendering="auto"
    stroke-opacity="1"
@@ -14,7 +14,7 @@
    stroke-dasharray="none"
    font-weight="normal"
    stroke-width="1"
-   height="251.3186"
+   height="296.32812"
    font-family="Dialog"
    font-style="normal"
    stroke-linejoin="miter"
@@ -22,7 +22,7 @@
    stroke-dashoffset="0"
    image-rendering="auto"
    version="1.1"
-   id="svg561"
+   id="svg2543"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
@@ -43,12 +43,12 @@
            stop-opacity="1"
            stop-color="rgb(239,239,239)"
            offset="0%"
-           id="stop3" />
+           id="stop1929" />
         <stop
            stop-opacity="1"
            stop-color="rgb(205,205,205)"
            offset="100%"
-           id="stop5" />
+           id="stop1931" />
       </linearGradient>
       <linearGradient
          x1="-367"
@@ -62,12 +62,12 @@
            stop-opacity="0.8627"
            stop-color="rgb(255,255,255)"
            offset="0%"
-           id="stop8" />
+           id="stop1934" />
         <stop
            stop-opacity="0.1255"
            stop-color="rgb(255,255,255)"
            offset="100%"
-           id="stop10" />
+           id="stop1936" />
       </linearGradient>
       <linearGradient
          x1="-387.75"
@@ -81,12 +81,12 @@
            stop-opacity="1"
            stop-color="rgb(239,239,239)"
            offset="0%"
-           id="stop13" />
+           id="stop1939" />
         <stop
            stop-opacity="1"
            stop-color="rgb(205,205,205)"
            offset="100%"
-           id="stop15" />
+           id="stop1941" />
       </linearGradient>
       <linearGradient
          x1="-366.75"
@@ -100,12 +100,12 @@
            stop-opacity="0.8627"
            stop-color="rgb(255,255,255)"
            offset="0%"
-           id="stop18" />
+           id="stop1944" />
         <stop
            stop-opacity="0.1255"
            stop-color="rgb(255,255,255)"
            offset="100%"
-           id="stop20" />
+           id="stop1946" />
       </linearGradient>
       <linearGradient
          x1="-347.25"
@@ -119,12 +119,12 @@
            stop-opacity="0.8627"
            stop-color="rgb(255,255,255)"
            offset="0%"
-           id="stop23" />
+           id="stop1949" />
         <stop
            stop-opacity="0.1255"
            stop-color="rgb(255,255,255)"
            offset="100%"
-           id="stop25" />
+           id="stop1951" />
       </linearGradient>
       <linearGradient
          x1="-387.75"
@@ -138,12 +138,12 @@
            stop-opacity="1"
            stop-color="rgb(239,239,239)"
            offset="0%"
-           id="stop28" />
+           id="stop1954" />
         <stop
            stop-opacity="1"
            stop-color="rgb(205,205,205)"
            offset="100%"
-           id="stop30" />
+           id="stop1956" />
       </linearGradient>
       <linearGradient
          x1="-366.75"
@@ -157,12 +157,12 @@
            stop-opacity="0.8627"
            stop-color="rgb(255,255,255)"
            offset="0%"
-           id="stop33" />
+           id="stop1959" />
         <stop
            stop-opacity="0.1255"
            stop-color="rgb(255,255,255)"
            offset="100%"
-           id="stop35" />
+           id="stop1961" />
       </linearGradient>
       <linearGradient
          x1="-347.25"
@@ -176,12 +176,12 @@
            stop-opacity="0.8627"
            stop-color="rgb(255,255,255)"
            offset="0%"
-           id="stop38" />
+           id="stop1964" />
         <stop
            stop-opacity="0.1255"
            stop-color="rgb(255,255,255)"
            offset="100%"
-           id="stop40" />
+           id="stop1966" />
       </linearGradient>
       <linearGradient
          x1="296.41321"
@@ -195,12 +195,12 @@
            stop-opacity="1"
            stop-color="rgb(229,246,238)"
            offset="0%"
-           id="stop43" />
+           id="stop1969" />
         <stop
            stop-opacity="1"
            stop-color="rgb(171,226,201)"
            offset="100%"
-           id="stop45" />
+           id="stop1971" />
       </linearGradient>
       <linearGradient
          x1="296.41321"
@@ -212,14 +212,14 @@
          spreadMethod="pad">
         <stop
            stop-opacity="1"
-           stop-color="rgb(237,244,203)"
+           stop-color="rgb(227,233,200)"
            offset="0%"
-           id="stop48" />
+           id="stop1974" />
         <stop
            stop-opacity="1"
-           stop-color="rgb(198,221,88)"
+           stop-color="rgb(165,184,78)"
            offset="100%"
-           id="stop50" />
+           id="stop1976" />
       </linearGradient>
       <linearGradient
          x1="296.41321"
@@ -231,14 +231,14 @@
          spreadMethod="pad">
         <stop
            stop-opacity="1"
-           stop-color="rgb(249,239,202)"
+           stop-color="rgb(237,244,203)"
            offset="0%"
-           id="stop53" />
+           id="stop1979" />
         <stop
            stop-opacity="1"
-           stop-color="rgb(234,203,86)"
+           stop-color="rgb(198,221,88)"
            offset="100%"
-           id="stop55" />
+           id="stop1981" />
       </linearGradient>
       <linearGradient
          x1="296.41321"
@@ -250,357 +250,411 @@
          spreadMethod="pad">
         <stop
            stop-opacity="1"
+           stop-color="rgb(249,239,202)"
+           offset="0%"
+           id="stop1984" />
+        <stop
+           stop-opacity="1"
+           stop-color="rgb(234,203,86)"
+           offset="100%"
+           id="stop1986" />
+      </linearGradient>
+      <linearGradient
+         x1="296.41321"
+         gradientUnits="userSpaceOnUse"
+         x2="296.41321"
+         y1="11.5342"
+         y2="36.034199"
+         id="linearGradient13"
+         spreadMethod="pad">
+        <stop
+           stop-opacity="1"
            stop-color="rgb(248,226,193)"
            offset="0%"
-           id="stop58" />
+           id="stop1989" />
         <stop
            stop-opacity="1"
            stop-color="rgb(231,161,55)"
            offset="100%"
-           id="stop60" />
+           id="stop1991" />
       </linearGradient>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath1">
         <path
            d="M 0,0 H 1222 V 682 H 0 Z"
-           id="path63" />
+           id="path1994" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath2">
         <path
            d="M -435,-280 H 787 V 402 H -435 Z"
-           id="path66" />
+           id="path1997" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath3">
         <path
            d="m -34,-47.0342 h 1222 v 682 H -34 Z"
-           id="path69" />
+           id="path2000" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath4">
         <path
            d="M -4.5322,-47.0342 H 79.382 v 682 H -4.5322 Z"
-           id="path72" />
+           id="path2003" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath5">
         <path
            d="M -532,-47.0342 H 690 v 682 H -532 Z"
-           id="path75" />
+           id="path2006" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath6">
         <path
            d="M -34,-25.8071 H 1188 V 196.8868 H -34 Z"
-           id="path78" />
+           id="path2009" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath7">
         <path
            d="M -532,-25.8071 H 690 V 196.8868 H -532 Z"
-           id="path81" />
+           id="path2012" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath8">
         <path
            d="m -34,-177.0342 h 1222 v 682 H -34 Z"
-           id="path84" />
+           id="path2015" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath9">
         <path
            d="M -4.5322,-177.0342 H 79.382 v 682 H -4.5322 Z"
-           id="path87" />
+           id="path2018" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath10">
         <path
            d="M -532,-177.0342 H 690 v 682 H -532 Z"
-           id="path90" />
+           id="path2021" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath11">
         <path
            d="m -34.25,-273.3665 h 1222 v 682 h -1222 z"
-           id="path93" />
+           id="path2024" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath12">
         <path
            d="m -4.5494,-273.3665 h 83.9142 v 682 H -4.5494 Z"
-           id="path96" />
+           id="path2027" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath13">
         <path
            d="m -532.25,-273.3665 h 1222 v 682 h -1222 z"
-           id="path99" />
+           id="path2030" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath14">
         <path
            d="m -34.25,-99.7115 h 1222 v 222.6939 h -1222 z"
-           id="path102" />
+           id="path2033" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath15">
         <path
            d="m -532.25,-99.7115 h 1222 v 222.6939 h -1222 z"
-           id="path105" />
+           id="path2036" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath16">
         <path
            d="m -34.25,-403.3665 h 1222 v 682 h -1222 z"
-           id="path108" />
+           id="path2039" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath17">
         <path
            d="m -4.5494,-403.3665 h 83.9142 v 682 H -4.5494 Z"
-           id="path111" />
+           id="path2042" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath18">
         <path
            d="m -532.25,-403.3665 h 1222 v 682 h -1222 z"
-           id="path114" />
+           id="path2045" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath19">
         <path
            d="m -34.25,-497.8105 h 1222 v 682 h -1222 z"
-           id="path117" />
+           id="path2048" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath20">
         <path
            d="m -4.5494,-497.8105 h 83.9142 v 682 H -4.5494 Z"
-           id="path120" />
+           id="path2051" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath21">
         <path
            d="m -532.25,-497.8105 h 1222 v 682 h -1222 z"
-           id="path123" />
+           id="path2054" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath22">
         <path
            d="m -34.25,-172.9994 h 1222 V 49.6945 h -1222 z"
-           id="path126" />
+           id="path2057" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath23">
         <path
            d="m -532.25,-172.9994 h 1222 V 49.6945 h -1222 z"
-           id="path129" />
+           id="path2060" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath24">
         <path
            d="m -34.25,-627.8105 h 1222 v 682 h -1222 z"
-           id="path132" />
+           id="path2063" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath25">
         <path
            d="m -4.5494,-627.8105 h 83.9142 v 682 H -4.5494 Z"
-           id="path135" />
+           id="path2066" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath26">
         <path
            d="m -532.25,-627.8105 h 1222 v 682 h -1222 z"
-           id="path138" />
+           id="path2069" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath27">
         <path
            d="m -718.4132,-99.5342 h 1222 v 682 h -1222 z"
-           id="path141" />
+           id="path2072" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath28">
         <path
            d="M -90.9592,-99.5342 H 57.162 v 682 H -90.9592 Z"
-           id="path144" />
+           id="path2075" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath29">
         <path
            d="m -1014.4132,-99.5342 h 1222 v 682 h -1222 z"
-           id="path147" />
+           id="path2078" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath30">
         <path
            d="m -718.4132,-323.7764 h 1222 v 1678.7692 h -1222 z"
-           id="path150" />
+           id="path2081" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath31">
         <path
            d="m -1014.4132,-323.7764 h 1222 v 1678.7692 h -1222 z"
-           id="path153" />
+           id="path2084" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath32">
         <path
            d="m -718.4132,-144.5342 h 1222 v 682 h -1222 z"
-           id="path156" />
+           id="path2087" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath33">
         <path
            d="M -90.9592,-144.5342 H 57.162 v 682 H -90.9592 Z"
-           id="path159" />
+           id="path2090" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath34">
         <path
            d="m -1014.4132,-144.5342 h 1222 v 682 h -1222 z"
-           id="path162" />
+           id="path2093" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath35">
         <path
            d="m -718.4132,-434.5457 h 1222 v 1678.7692 h -1222 z"
-           id="path165" />
+           id="path2096" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath36">
         <path
            d="m -1014.4132,-434.5457 h 1222 v 1678.7692 h -1222 z"
-           id="path168" />
+           id="path2099" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath37">
         <path
            d="m -718.4132,-189.5342 h 1222 v 682 h -1222 z"
-           id="path171" />
+           id="path2102" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath38">
         <path
            d="M -90.9592,-189.5342 H 57.162 v 682 H -90.9592 Z"
-           id="path174" />
+           id="path2105" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath39">
         <path
            d="m -1014.4132,-189.5342 h 1222 v 682 h -1222 z"
-           id="path177" />
+           id="path2108" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath40">
         <path
            d="m -718.4132,-545.3149 h 1222 v 1678.7692 h -1222 z"
-           id="path180" />
+           id="path2111" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath41">
         <path
            d="m -1014.4132,-545.3149 h 1222 v 1678.7692 h -1222 z"
-           id="path183" />
+           id="path2114" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath42">
         <path
            d="m -718.4132,-234.5342 h 1222 v 682 h -1222 z"
-           id="path186" />
+           id="path2117" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath43">
         <path
            d="M -90.9592,-234.5342 H 57.162 v 682 H -90.9592 Z"
-           id="path189" />
+           id="path2120" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath44">
         <path
            d="m -1014.4132,-234.5342 h 1222 v 682 h -1222 z"
-           id="path192" />
+           id="path2123" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath45">
         <path
            d="m -718.4132,-656.0841 h 1222 v 1678.7692 h -1222 z"
-           id="path195" />
+           id="path2126" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath46">
         <path
            d="m -1014.4132,-656.0841 h 1222 v 1678.7692 h -1222 z"
-           id="path198" />
+           id="path2129" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath47">
         <path
            d="m -718.4132,-279.5342 h 1222 v 682 h -1222 z"
-           id="path201" />
+           id="path2132" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath48">
         <path
            d="M -90.9592,-279.5342 H 57.162 v 682 H -90.9592 Z"
-           id="path204" />
+           id="path2135" />
       </clipPath>
       <clipPath
          clipPathUnits="userSpaceOnUse"
          id="clipPath49">
         <path
            d="m -1014.4132,-279.5342 h 1222 v 682 h -1222 z"
-           id="path207" />
+           id="path2138" />
+      </clipPath>
+      <clipPath
+         clipPathUnits="userSpaceOnUse"
+         id="clipPath50">
+        <path
+           d="m -718.4132,-766.8534 h 1222 V 911.9159 h -1222 z"
+           id="path2141" />
+      </clipPath>
+      <clipPath
+         clipPathUnits="userSpaceOnUse"
+         id="clipPath51">
+        <path
+           d="m -1014.4132,-766.8534 h 1222 V 911.9159 h -1222 z"
+           id="path2144" />
+      </clipPath>
+      <clipPath
+         clipPathUnits="userSpaceOnUse"
+         id="clipPath52">
+        <path
+           d="m -718.4132,-324.5342 h 1222 v 682 h -1222 z"
+           id="path2147" />
+      </clipPath>
+      <clipPath
+         clipPathUnits="userSpaceOnUse"
+         id="clipPath53">
+        <path
+           d="M -90.9592,-324.5342 H 57.162 v 682 H -90.9592 Z"
+           id="path2150" />
+      </clipPath>
+      <clipPath
+         clipPathUnits="userSpaceOnUse"
+         id="clipPath54">
+        <path
+           d="m -1014.4132,-324.5342 h 1222 v 682 h -1222 z"
+           id="path2153" />
       </clipPath>
     </defs>
   </defs>
@@ -608,9 +662,9 @@
      fill="#f5f5f5"
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#f5f5f5"
-     id="g213">
+     id="g2159">
     <rect
        x="-419.25"
        y="-264.12109"
@@ -620,15 +674,15 @@
        ry="4"
        height="200"
        stroke="none"
-       id="rect211" />
+       id="rect2157" />
   </g>
   <g
      fill="#ebebeb"
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#ebebeb"
-     id="g217">
+     id="g2163">
     <rect
        x="-419.25"
        width="560"
@@ -636,34 +690,34 @@
        y="-264.12109"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="rect215" />
+       id="rect2161" />
   </g>
   <g
      font-size="13px"
      stroke-linecap="butt"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      text-rendering="geometricPrecision"
      font-family="sans-serif"
      shape-rendering="geometricPrecision"
      font-weight="bold"
      stroke-miterlimit="1.45"
-     id="g221">
+     id="g2167">
     <text
        x="-277.1243"
        xml:space="preserve"
        y="-246.5527"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text219">Serial Command Embedded in SOF Frame</text>
+       id="text2165">Serial Command Embedded in SOF Frame</text>
   </g>
   <g
      text-rendering="geometricPrecision"
      stroke-miterlimit="1.45"
      stroke-dasharray="6, 2"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g225">
+     id="g2171">
     <rect
        x="-419.25"
        y="-264.12109"
@@ -673,14 +727,14 @@
        rx="4"
        ry="4"
        height="200"
-       id="rect223" />
+       id="rect2169" />
   </g>
   <g
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-666.90616,-24.683106)"
+     transform="translate(-666.91325,-24.681903)"
      image-rendering="optimizeQuality"
-     id="g247">
+     id="g2193">
     <image
        x="0"
        y="0"
@@ -693,7 +747,7 @@ mxO+lnt5lCd5rjAFBdiesy+jhDPsIq/yVmEKzj+I8uZsf4gSfpePSlNQgB/PZ+PN
 OTvbMPBZaYrvAnwkzu8CLuACLuACqQIvLydGa31Kxf0AAAAASUVORK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image227" />
+       id="image2173" />
     <image
        x="0"
        y="0"
@@ -705,7 +759,7 @@ QBDEQCORUcB3QAnkZEj0388X4Hw3OUuTGKZpmqYJjjLOMq4yVhl3GU8ZbxlfGX+Z
 RppGmkaaRppGmkaaRppGmkaaRppG1AbG7ZIBO0NCHAAAAABJRU5ErkJggg=="
        height="32"
        preserveAspectRatio="none"
-       id="image229" />
+       id="image2175" />
     <image
        x="0"
        y="0"
@@ -719,7 +773,7 @@ YRHpWRoIXuHmdKULLCRFzGkIu0Io4On0oDudYZdIVxjD/kLoM76dXrCIdImc1rBP
 2cGfAwrYM2ygAAUoQAEK+CHgA6lvSk97Q2LCAAAAAElFTkSuQmCC"
        height="32"
        preserveAspectRatio="none"
-       id="image231" />
+       id="image2177" />
     <image
        x="0"
        y="0"
@@ -731,7 +785,7 @@ IRQFQeGyK8ASLMH8MsH++/G1cB/DWdh8Wqv15Df3PPLMX155/7wUAAAAAAAAAAAA
 AAAAAADANcABDP6RgTI0q7QAAAAASUVORK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image233" />
+       id="image2179" />
     <image
        x="0"
        y="0"
@@ -743,7 +797,7 @@ IBQD0WBn7wiO4AB2H3T/fUxtI4rlBa7Ok6R52XDhumuuuuKyS3rYfnAKAAAAAAAA
 AAAAAAAAAAAAAPAVsACP6ZmBg2qKHgAAAABJRU5ErkJggg=="
        height="32"
        preserveAspectRatio="none"
-       id="image235" />
+       id="image2181" />
     <image
        x="0"
        y="0"
@@ -758,7 +812,7 @@ JU4FZK2EGtrmdzA1j9BLbMxjUmVNAfoMDXTMI8bmIboJWSTKniKq5hF6iS765neh
 RK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image237" />
+       id="image2183" />
     <image
        x="0"
        y="0"
@@ -770,7 +824,7 @@ UBTF0CY4PCOwAQPgfgL778MA9fcKXpNjCvCWaaRppGmkaaRppGmkaaRppGmkaaRp
 pPGUscq4y7jKOMs4ytjL2MqmaZqmn/cB5OOaAcaws0wAAAAASUVORK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image239" />
+       id="image2185" />
     <image
        x="0"
        y="0"
@@ -785,7 +839,7 @@ rz/Xs4/sU551e2XgpG3XwqlYz16rXNEBXtp2qVUciUQikYjyBoYpTmGwDstKAAAA
 AElFTkSuQmCC"
        height="32"
        preserveAspectRatio="none"
-       id="image241" />
+       id="image2187" />
     <path
        fill="#c0c0c0"
        d="m -388,-155.9658 h 498 v 63 q 0,3 -3,3 h -492 q -3,0 -3,-3 z"
@@ -793,7 +847,7 @@ AElFTkSuQmCC"
        transform="translate(401,232.9658)"
        stroke="none"
        image-rendering="auto"
-       id="path243" />
+       id="path2189" />
     <path
        fill="url(#linearGradient1)"
        d="m -388,-216.9658 q 0,-3 3,-3 h 492 q 3,0 3,3 v 62 h -498 z"
@@ -801,7 +855,7 @@ AElFTkSuQmCC"
        transform="translate(401,232.9658)"
        stroke="none"
        image-rendering="auto"
-       id="path245"
+       id="path2191"
        style="fill:url(#linearGradient1)" />
   </g>
   <g
@@ -809,45 +863,45 @@ AElFTkSuQmCC"
      text-rendering="geometricPrecision"
      stroke-width="2"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#f6f6f6"
-     id="g253">
+     id="g2199">
     <path
        fill="none"
        d="m -386,-216.9658 q 0,-1 1,-1 h 492 q 1,0 1,1 v 124 q 0,1 -1,1 h -492 q -1,0 -1,-1 z"
        clip-path="url(#clipPath2)"
-       id="path249" />
+       id="path2195" />
     <path
        fill="none"
        d="m -386,-216.9658 q 0,-1 1,-1 h 492 q 1,0 1,1 v 124 q 0,1 -1,1 h -492 q -1,0 -1,-1 z"
        stroke-width="1"
        clip-path="url(#clipPath2)"
        stroke="#c0c0c0"
-       id="path251" />
+       id="path2197" />
   </g>
   <g
      text-rendering="geometricPrecision"
      stroke-miterlimit="1.45"
      shape-rendering="geometricPrecision"
      font-family="sans-serif"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g257">
+     id="g2203">
     <text
        x="-382"
        xml:space="preserve"
        y="-202.3643"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text255">Serial API Data Frame (SOF 0x01)</text>
+       id="text2201">Serial API Data Frame (SOF 0x01)</text>
   </g>
   <g
      fill="#a6bdd4"
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#a6bdd4"
-     id="g263">
+     id="g2209">
     <rect
        x="-367"
        y="-189.96581"
@@ -857,13 +911,13 @@ AElFTkSuQmCC"
        ry="1.5"
        height="90"
        stroke="none"
-       id="rect259" />
+       id="rect2205" />
     <path
        fill="url(#linearGradient2)"
        d="m -366.25,-186.9658 q 0,-2.25 2.25,-2.25 h 296.4667 q 2.25,0 2.25,2.25 0,2.25 -148.2334,35.25 -148.2333,33 -150.4833,33 -2.25,0 -2.25,-2.25 z"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="path261"
+       id="path2207"
        style="fill:url(#linearGradient2)" />
   </g>
   <g
@@ -871,24 +925,24 @@ AElFTkSuQmCC"
      stroke-miterlimit="1.45"
      shape-rendering="geometricPrecision"
      font-family="sans-serif"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g267">
+     id="g2213">
     <text
        x="-361"
        xml:space="preserve"
        y="-172.3643"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text265">Serial Dongle Command</text>
+       id="text2211">Serial Dongle Command</text>
   </g>
   <g
      fill="#f5f5f5"
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#f5f5f5"
-     id="g273">
+     id="g2219">
     <rect
        x="-419.125"
        y="-38.944099"
@@ -898,7 +952,7 @@ AElFTkSuQmCC"
        ry="4"
        height="200"
        stroke="none"
-       id="rect269" />
+       id="rect2215" />
     <rect
        x="-419.125"
        y="-38.944099"
@@ -907,34 +961,34 @@ AElFTkSuQmCC"
        width="560"
        height="25.310499"
        stroke="none"
-       id="rect271" />
+       id="rect2217" />
   </g>
   <g
      font-size="13px"
      stroke-linecap="butt"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      text-rendering="geometricPrecision"
      font-family="sans-serif"
      shape-rendering="geometricPrecision"
      font-weight="bold"
      stroke-miterlimit="1.45"
-     id="g277">
+     id="g2223">
     <text
        x="-292.14481"
        xml:space="preserve"
        y="-21.3757"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text275">Send Data Command Embedded in SOF Frame</text>
+       id="text2221">Send Data Command Embedded in SOF Frame</text>
   </g>
   <g
      text-rendering="geometricPrecision"
      stroke-miterlimit="1.45"
      stroke-dasharray="6, 2"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g281">
+     id="g2227">
     <rect
        x="-419.125"
        y="-38.944099"
@@ -944,14 +998,14 @@ AElFTkSuQmCC"
        rx="4"
        ry="4"
        height="200"
-       id="rect279" />
+       id="rect2225" />
   </g>
   <g
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-666.65616,201.64919)"
+     transform="translate(-666.66325,201.6504)"
      image-rendering="optimizeQuality"
-     id="g303">
+     id="g2249">
     <image
        x="0"
        y="0"
@@ -964,7 +1018,7 @@ mxO+lnt5lCd5rjAFBdiesy+jhDPsIq/yVmEKzj+I8uZsf4gSfpePSlNQgB/PZ+PN
 OTvbMPBZaYrvAnwkzu8CLuACLuACqQIvLydGa31Kxf0AAAAASUVORK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image283" />
+       id="image2229" />
     <image
        x="0"
        y="0"
@@ -976,7 +1030,7 @@ QBDEQCORUcB3QAnkZEj0388X4Hw3OUuTGKZpmqYJjjLOMq4yVhl3GU8ZbxlfGX+Z
 RppGmkaaRppGmkaaRppGmkaaRppG1AbG7ZIBO0NCHAAAAABJRU5ErkJggg=="
        height="32"
        preserveAspectRatio="none"
-       id="image285" />
+       id="image2231" />
     <image
        x="0"
        y="0"
@@ -990,7 +1044,7 @@ YRHpWRoIXuHmdKULLCRFzGkIu0Io4On0oDudYZdIVxjD/kLoM76dXrCIdImc1rBP
 2cGfAwrYM2ygAAUoQAEK+CHgA6lvSk97Q2LCAAAAAElFTkSuQmCC"
        height="32"
        preserveAspectRatio="none"
-       id="image287" />
+       id="image2233" />
     <image
        x="0"
        y="0"
@@ -1002,7 +1056,7 @@ IRQFQeGyK8ASLMH8MsH++/G1cB/DWdh8Wqv15Df3PPLMX155/7wUAAAAAAAAAAAA
 AAAAAADANcABDP6RgTI0q7QAAAAASUVORK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image289" />
+       id="image2235" />
     <image
        x="0"
        y="0"
@@ -1014,7 +1068,7 @@ IBQD0WBn7wiO4AB2H3T/fUxtI4rlBa7Ok6R52XDhumuuuuKyS3rYfnAKAAAAAAAA
 AAAAAAAAAAAAAPAVsACP6ZmBg2qKHgAAAABJRU5ErkJggg=="
        height="32"
        preserveAspectRatio="none"
-       id="image291" />
+       id="image2237" />
     <image
        x="0"
        y="0"
@@ -1029,7 +1083,7 @@ JU4FZK2EGtrmdzA1j9BLbMxjUmVNAfoMDXTMI8bmIboJWSTKniKq5hF6iS765neh
 RK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image293" />
+       id="image2239" />
     <image
        x="0"
        y="0"
@@ -1041,7 +1095,7 @@ UBTF0CY4PCOwAQPgfgL778MA9fcKXpNjCvCWaaRppGmkaaRppGmkaaRppGmkaaRp
 pPGUscq4y7jKOMs4ytjL2MqmaZqmn/cB5OOaAcaws0wAAAAASUVORK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image295" />
+       id="image2241" />
     <image
        x="0"
        y="0"
@@ -1056,7 +1110,7 @@ rz/Xs4/sU551e2XgpG3XwqlYz16rXNEBXtp2qVUciUQikYjyBoYpTmGwDstKAAAA
 AElFTkSuQmCC"
        height="32"
        preserveAspectRatio="none"
-       id="image297" />
+       id="image2243" />
     <path
        fill="#c0c0c0"
        d="m -387.75,70.3665 h 498 v 63 q 0,3 -3,3 h -492 q -3,0 -3,-3 z"
@@ -1064,7 +1118,7 @@ AElFTkSuQmCC"
        transform="translate(400.75,6.6335)"
        stroke="none"
        image-rendering="auto"
-       id="path299" />
+       id="path2245" />
     <path
        fill="url(#linearGradient3)"
        d="m -387.75,9.3665 q 0,-3 3,-3 h 492 q 3,0 3,3 v 62 h -498 z"
@@ -1072,7 +1126,7 @@ AElFTkSuQmCC"
        transform="translate(400.75,6.6335)"
        stroke="none"
        image-rendering="auto"
-       id="path301"
+       id="path2247"
        style="fill:url(#linearGradient3)" />
   </g>
   <g
@@ -1080,45 +1134,45 @@ AElFTkSuQmCC"
      text-rendering="geometricPrecision"
      stroke-width="2"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#f6f6f6"
-     id="g309">
+     id="g2255">
     <path
        fill="none"
        d="m -385.75,9.3665 q 0,-1 1,-1 h 492 q 1,0 1,1 v 124 q 0,1 -1,1 h -492 q -1,0 -1,-1 z"
        clip-path="url(#clipPath2)"
-       id="path305" />
+       id="path2251" />
     <path
        fill="none"
        d="m -385.75,9.3665 q 0,-1 1,-1 h 492 q 1,0 1,1 v 124 q 0,1 -1,1 h -492 q -1,0 -1,-1 z"
        stroke-width="1"
        clip-path="url(#clipPath2)"
        stroke="#c0c0c0"
-       id="path307" />
+       id="path2253" />
   </g>
   <g
      text-rendering="geometricPrecision"
      stroke-miterlimit="1.45"
      shape-rendering="geometricPrecision"
      font-family="sans-serif"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g313">
+     id="g2259">
     <text
        x="-381.75"
        xml:space="preserve"
        y="23.968"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text311">Serial API Data Frame (SOF 0x01)</text>
+       id="text2257">Serial API Data Frame (SOF 0x01)</text>
   </g>
   <g
      fill="#a6bdd4"
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#a6bdd4"
-     id="g319">
+     id="g2265">
     <rect
        x="-366.75"
        y="36.366501"
@@ -1128,13 +1182,13 @@ AElFTkSuQmCC"
        ry="1.5"
        height="90"
        stroke="none"
-       id="rect315" />
+       id="rect2261" />
     <path
        fill="url(#linearGradient4)"
        d="m -366,39.3665 q 0,-2.25 2.25,-2.25 h 296.4667 q 2.25,0 2.25,2.25 0,2.25 -148.2334,35.25 -148.2333,33 -150.4833,33 -2.25,0 -2.25,-2.25 z"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="path317"
+       id="path2263"
        style="fill:url(#linearGradient4)" />
   </g>
   <g
@@ -1142,24 +1196,24 @@ AElFTkSuQmCC"
      stroke-miterlimit="1.45"
      shape-rendering="geometricPrecision"
      font-family="sans-serif"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g323">
+     id="g2269">
     <text
        x="-360.75"
        xml:space="preserve"
        y="53.967999"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text321">Send Data Command (0x13)</text>
+       id="text2267">Send Data Command (0x13)</text>
   </g>
   <g
      fill="#e3b166"
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#e3b166"
-     id="g329">
+     id="g2275">
     <rect
        x="-347.25"
        y="65.366501"
@@ -1169,13 +1223,13 @@ AElFTkSuQmCC"
        ry="5"
        height="52"
        stroke="none"
-       id="rect325" />
+       id="rect2271" />
     <path
        fill="url(#linearGradient5)"
        d="m -344.75,75.3665 q 0,-7.5 7.5,-7.5 H -75.8 q 7.5,0 7.5,7.5 0,7.5 -130.725,18.3 -130.725,10.8 -138.225,10.8 -7.5,0 -7.5,-7.5 z"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="path327"
+       id="path2273"
        style="fill:url(#linearGradient5)" />
   </g>
   <g
@@ -1183,24 +1237,24 @@ AElFTkSuQmCC"
      stroke-miterlimit="1.45"
      shape-rendering="geometricPrecision"
      font-family="sans-serif"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g333">
+     id="g2279">
     <text
        x="-341.25"
        xml:space="preserve"
        y="82.968002"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text331">Z-Wave Controlled Command</text>
+       id="text2277">Z-Wave Controlled Command</text>
   </g>
   <g
      fill="#f5f5f5"
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#f5f5f5"
-     id="g339">
+     id="g2285">
     <rect
        x="-419.25"
        y="186.23289"
@@ -1210,7 +1264,7 @@ AElFTkSuQmCC"
        ry="4"
        height="200"
        stroke="none"
-       id="rect335" />
+       id="rect2281" />
     <rect
        x="-419.25"
        y="186.23289"
@@ -1219,34 +1273,34 @@ AElFTkSuQmCC"
        width="560"
        height="25.310499"
        stroke="none"
-       id="rect337" />
+       id="rect2283" />
   </g>
   <g
      font-size="13px"
      stroke-linecap="butt"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      text-rendering="geometricPrecision"
      font-family="sans-serif"
      shape-rendering="geometricPrecision"
      font-weight="bold"
      stroke-miterlimit="1.45"
-     id="g343">
+     id="g2289">
     <text
        x="-325.1633"
        xml:space="preserve"
        y="203.8013"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text341">Application Command Handler Embedded in SOF Frame</text>
+       id="text2287">Application Command Handler Embedded in SOF Frame</text>
   </g>
   <g
      text-rendering="geometricPrecision"
      stroke-miterlimit="1.45"
      stroke-dasharray="6, 2"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g347">
+     id="g2293">
     <rect
        x="-419.25"
        y="186.23289"
@@ -1256,14 +1310,14 @@ AElFTkSuQmCC"
        rx="4"
        ry="4"
        height="200"
-       id="rect345" />
+       id="rect2291" />
   </g>
   <g
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-666.65616,426.09319)"
+     transform="translate(-666.66325,426.0944)"
      image-rendering="optimizeQuality"
-     id="g369">
+     id="g2315">
     <image
        x="0"
        y="0"
@@ -1276,7 +1330,7 @@ mxO+lnt5lCd5rjAFBdiesy+jhDPsIq/yVmEKzj+I8uZsf4gSfpePSlNQgB/PZ+PN
 OTvbMPBZaYrvAnwkzu8CLuACLuACqQIvLydGa31Kxf0AAAAASUVORK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image349" />
+       id="image2295" />
     <image
        x="0"
        y="0"
@@ -1288,7 +1342,7 @@ QBDEQCORUcB3QAnkZEj0388X4Hw3OUuTGKZpmqYJjjLOMq4yVhl3GU8ZbxlfGX+Z
 RppGmkaaRppGmkaaRppGmkaaRppG1AbG7ZIBO0NCHAAAAABJRU5ErkJggg=="
        height="32"
        preserveAspectRatio="none"
-       id="image351" />
+       id="image2297" />
     <image
        x="0"
        y="0"
@@ -1302,7 +1356,7 @@ YRHpWRoIXuHmdKULLCRFzGkIu0Io4On0oDudYZdIVxjD/kLoM76dXrCIdImc1rBP
 2cGfAwrYM2ygAAUoQAEK+CHgA6lvSk97Q2LCAAAAAElFTkSuQmCC"
        height="32"
        preserveAspectRatio="none"
-       id="image353" />
+       id="image2299" />
     <image
        x="0"
        y="0"
@@ -1314,7 +1368,7 @@ IRQFQeGyK8ASLMH8MsH++/G1cB/DWdh8Wqv15Df3PPLMX155/7wUAAAAAAAAAAAA
 AAAAAADANcABDP6RgTI0q7QAAAAASUVORK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image355" />
+       id="image2301" />
     <image
        x="0"
        y="0"
@@ -1326,7 +1380,7 @@ IBQD0WBn7wiO4AB2H3T/fUxtI4rlBa7Ok6R52XDhumuuuuKyS3rYfnAKAAAAAAAA
 AAAAAAAAAAAAAPAVsACP6ZmBg2qKHgAAAABJRU5ErkJggg=="
        height="32"
        preserveAspectRatio="none"
-       id="image357" />
+       id="image2303" />
     <image
        x="0"
        y="0"
@@ -1341,7 +1395,7 @@ JU4FZK2EGtrmdzA1j9BLbMxjUmVNAfoMDXTMI8bmIboJWSTKniKq5hF6iS765neh
 RK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image359" />
+       id="image2305" />
     <image
        x="0"
        y="0"
@@ -1353,7 +1407,7 @@ UBTF0CY4PCOwAQPgfgL778MA9fcKXpNjCvCWaaRppGmkaaRppGmkaaRppGmkaaRp
 pPGUscq4y7jKOMs4ytjL2MqmaZqmn/cB5OOaAcaws0wAAAAASUVORK5CYII="
        height="32"
        preserveAspectRatio="none"
-       id="image361" />
+       id="image2307" />
     <image
        x="0"
        y="0"
@@ -1368,7 +1422,7 @@ rz/Xs4/sU551e2XgpG3XwqlYz16rXNEBXtp2qVUciUQikYjyBoYpTmGwDstKAAAA
 AElFTkSuQmCC"
        height="32"
        preserveAspectRatio="none"
-       id="image363" />
+       id="image2309" />
     <path
        fill="#c0c0c0"
        d="m -387.75,294.8105 h 498 v 63 q 0,3 -3,3 h -492 q -3,0 -3,-3 z"
@@ -1376,7 +1430,7 @@ AElFTkSuQmCC"
        transform="translate(400.75,-217.8105)"
        stroke="none"
        image-rendering="auto"
-       id="path365" />
+       id="path2311" />
     <path
        fill="url(#linearGradient6)"
        d="m -387.75,233.8105 q 0,-3 3,-3 h 492 q 3,0 3,3 v 62 h -498 z"
@@ -1384,7 +1438,7 @@ AElFTkSuQmCC"
        transform="translate(400.75,-217.8105)"
        stroke="none"
        image-rendering="auto"
-       id="path367"
+       id="path2313"
        style="fill:url(#linearGradient6)" />
   </g>
   <g
@@ -1392,45 +1446,45 @@ AElFTkSuQmCC"
      text-rendering="geometricPrecision"
      stroke-width="2"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#f6f6f6"
-     id="g375">
+     id="g2321">
     <path
        fill="none"
        d="m -385.75,233.8105 q 0,-1 1,-1 h 492 q 1,0 1,1 v 124 q 0,1 -1,1 h -492 q -1,0 -1,-1 z"
        clip-path="url(#clipPath2)"
-       id="path371" />
+       id="path2317" />
     <path
        fill="none"
        d="m -385.75,233.8105 q 0,-1 1,-1 h 492 q 1,0 1,1 v 124 q 0,1 -1,1 h -492 q -1,0 -1,-1 z"
        stroke-width="1"
        clip-path="url(#clipPath2)"
        stroke="#c0c0c0"
-       id="path373" />
+       id="path2319" />
   </g>
   <g
      text-rendering="geometricPrecision"
      stroke-miterlimit="1.45"
      shape-rendering="geometricPrecision"
      font-family="sans-serif"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g379">
+     id="g2325">
     <text
        x="-381.75"
        xml:space="preserve"
        y="248.41209"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text377">Serial API Data Frame (SOF 0x01)</text>
+       id="text2323">Serial API Data Frame (SOF 0x01)</text>
   </g>
   <g
      fill="#a6bdd4"
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#a6bdd4"
-     id="g385">
+     id="g2331">
     <rect
        x="-366.75"
        y="260.81049"
@@ -1440,13 +1494,13 @@ AElFTkSuQmCC"
        ry="1.5"
        height="90"
        stroke="none"
-       id="rect381" />
+       id="rect2327" />
     <path
        fill="url(#linearGradient7)"
        d="m -366,263.8105 q 0,-2.25 2.25,-2.25 h 296.4667 q 2.25,0 2.25,2.25 0,2.25 -148.2334,35.25 -148.2333,33 -150.4833,33 -2.25,0 -2.25,-2.25 z"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="path383"
+       id="path2329"
        style="fill:url(#linearGradient7)" />
   </g>
   <g
@@ -1454,24 +1508,24 @@ AElFTkSuQmCC"
      stroke-miterlimit="1.45"
      shape-rendering="geometricPrecision"
      font-family="sans-serif"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g389">
+     id="g2335">
     <text
        x="-360.75"
        xml:space="preserve"
        y="278.41211"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text387">Application Command Handler (0x04)</text>
+       id="text2333">Application Command Handler (0x04)</text>
   </g>
   <g
      fill="#e3b166"
      text-rendering="geometricPrecision"
      shape-rendering="geometricPrecision"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke="#e3b166"
-     id="g395">
+     id="g2341">
     <rect
        x="-347.25"
        y="289.81049"
@@ -1481,13 +1535,13 @@ AElFTkSuQmCC"
        ry="5"
        height="52"
        stroke="none"
-       id="rect391" />
+       id="rect2337" />
     <path
        fill="url(#linearGradient8)"
        d="m -344.75,299.8105 q 0,-7.5 7.5,-7.5 H -75.8 q 7.5,0 7.5,7.5 0,7.5 -130.725,18.3 -130.725,10.8001 -138.225,10.8001 -7.5,0 -7.5,-7.5 z"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="path393"
+       id="path2339"
        style="fill:url(#linearGradient8)" />
   </g>
   <g
@@ -1495,27 +1549,27 @@ AElFTkSuQmCC"
      stroke-miterlimit="1.45"
      shape-rendering="geometricPrecision"
      font-family="sans-serif"
-     transform="translate(-265.90616,208.28269)"
+     transform="translate(-265.91325,208.2839)"
      stroke-linecap="butt"
-     id="g399">
+     id="g2345">
     <text
        x="-341.25"
        xml:space="preserve"
        y="307.41211"
        clip-path="url(#clipPath2)"
        stroke="none"
-       id="text397">Z-Wave Supported Command</text>
+       id="text2343">Z-Wave Supported Command</text>
   </g>
   <g
-     id="g953"
-     transform="translate(-700.90616,-71.717306)">
+     id="g3064"
+     transform="translate(-700.91325,-71.716103)">
     <g
        fill="#f5f5f5"
        text-rendering="geometricPrecision"
        shape-rendering="geometricPrecision"
        transform="translate(435,280)"
        stroke="#f5f5f5"
-       id="g405">
+       id="g2351">
       <rect
          x="266.4133"
          y="-207.7764"
@@ -1523,9 +1577,9 @@ AElFTkSuQmCC"
          width="504.6218"
          rx="4"
          ry="4"
-         height="250.3105"
+         height="295.31049"
          stroke="none"
-         id="rect401" />
+         id="rect2347" />
       <rect
          x="266.4133"
          y="-207.7764"
@@ -1534,7 +1588,7 @@ AElFTkSuQmCC"
          width="504.6218"
          height="25.310499"
          stroke="none"
-         id="rect403" />
+         id="rect2349" />
     </g>
     <g
        font-size="13px"
@@ -1545,14 +1599,14 @@ AElFTkSuQmCC"
        shape-rendering="geometricPrecision"
        font-weight="bold"
        stroke-miterlimit="1.45"
-       id="g409">
+       id="g2355">
       <text
          x="304.78909"
          xml:space="preserve"
          y="-190.20799"
          clip-path="url(#clipPath2)"
          stroke="none"
-         id="text407">Z-Wave Open Systems Interconnections Model (OSI for Z-Wave)</text>
+         id="text2353">Z-Wave Open Systems Interconnections Model (OSI for Z-Wave)</text>
     </g>
     <g
        text-rendering="geometricPrecision"
@@ -1561,7 +1615,7 @@ AElFTkSuQmCC"
        shape-rendering="geometricPrecision"
        transform="translate(435,280)"
        stroke-linecap="butt"
-       id="g429">
+       id="g2379">
       <rect
          x="266.4133"
          y="-207.7764"
@@ -1570,62 +1624,8 @@ AElFTkSuQmCC"
          width="504.6218"
          rx="4"
          ry="4"
-         height="250.3105"
-         id="rect411" />
-      <rect
-         x="371.45981"
-         y="-159.96581"
-         clip-path="url(#clipPath2)"
-         fill="none"
-         width="255.7784"
-         stroke-dasharray="none"
-         height="30"
-         id="rect413" />
-      <text
-         x="633.23822"
-         y="-140.43069"
-         clip-path="url(#clipPath2)"
-         font-family="sans-serif"
-         stroke-dasharray="none"
-         stroke="none"
-         xml:space="preserve"
-         id="text415">End-User Solution</text>
-      <rect
-         x="371.45981"
-         y="-114.9658"
-         clip-path="url(#clipPath2)"
-         fill="none"
-         width="255.7784"
-         stroke-dasharray="none"
-         height="30"
-         id="rect417" />
-      <text
-         x="633.23822"
-         y="-95.430702"
-         clip-path="url(#clipPath2)"
-         font-family="sans-serif"
-         stroke-dasharray="none"
-         stroke="none"
-         xml:space="preserve"
-         id="text419">Z-Wave Network</text>
-      <rect
-         x="371.45981"
-         y="-69.965797"
-         clip-path="url(#clipPath2)"
-         fill="none"
-         width="255.7784"
-         stroke-dasharray="none"
-         height="30"
-         id="rect421" />
-      <text
-         x="633.23822"
-         y="-50.430698"
-         clip-path="url(#clipPath2)"
-         font-family="sans-serif"
-         stroke-dasharray="none"
-         stroke="none"
-         xml:space="preserve"
-         id="text423">Serial API</text>
+         height="295.31049"
+         id="rect2357" />
       <rect
          x="371.45981"
          y="-24.965799"
@@ -1634,7 +1634,7 @@ AElFTkSuQmCC"
          width="255.7784"
          stroke-dasharray="none"
          height="30"
-         id="rect425" />
+         id="rect2359" />
       <text
          x="633.23822"
          y="-5.4306998"
@@ -1643,14 +1643,86 @@ AElFTkSuQmCC"
          stroke-dasharray="none"
          stroke="none"
          xml:space="preserve"
-         id="text427">USB Port</text>
+         id="text2361">Serial Port</text>
+      <rect
+         x="371.45981"
+         y="-159.96581"
+         clip-path="url(#clipPath2)"
+         fill="none"
+         width="255.7784"
+         stroke-dasharray="none"
+         height="30"
+         id="rect2363" />
+      <text
+         x="633.23822"
+         y="-140.43069"
+         clip-path="url(#clipPath2)"
+         font-family="sans-serif"
+         stroke-dasharray="none"
+         stroke="none"
+         xml:space="preserve"
+         id="text2365">End-User Solution</text>
+      <rect
+         x="371.45981"
+         y="-114.9658"
+         clip-path="url(#clipPath2)"
+         fill="none"
+         width="255.7784"
+         stroke-dasharray="none"
+         height="30"
+         id="rect2367" />
+      <text
+         x="633.23822"
+         y="-95.430702"
+         clip-path="url(#clipPath2)"
+         font-family="sans-serif"
+         stroke-dasharray="none"
+         stroke="none"
+         xml:space="preserve"
+         id="text2369">Z-Wave Network</text>
+      <rect
+         x="371.45981"
+         y="-69.965797"
+         clip-path="url(#clipPath2)"
+         fill="none"
+         width="255.7784"
+         stroke-dasharray="none"
+         height="30"
+         id="rect2371" />
+      <text
+         x="633.23822"
+         y="-50.430698"
+         clip-path="url(#clipPath2)"
+         font-family="sans-serif"
+         stroke-dasharray="none"
+         stroke="none"
+         xml:space="preserve"
+         id="text2373">Serial API</text>
+      <rect
+         x="371.45981"
+         y="20.034201"
+         clip-path="url(#clipPath2)"
+         fill="none"
+         width="255.7784"
+         stroke-dasharray="none"
+         height="30"
+         id="rect2375" />
+      <text
+         x="633.23822"
+         y="39.569302"
+         clip-path="url(#clipPath2)"
+         font-family="sans-serif"
+         stroke-dasharray="none"
+         stroke="none"
+         xml:space="preserve"
+         id="text2377">USB Hardware</text>
     </g>
     <g
        text-rendering="geometricPrecision"
        shape-rendering="geometricPrecision"
        transform="translate(718.4132,99.5342)"
        image-rendering="optimizeQuality"
-       id="g451">
+       id="g2401">
       <image
          x="0"
          y="0"
@@ -1663,7 +1735,7 @@ mxO+lnt5lCd5rjAFBdiesy+jhDPsIq/yVmEKzj+I8uZsf4gSfpePSlNQgB/PZ+PN
 OTvbMPBZaYrvAnwkzu8CLuACLuACqQIvLydGa31Kxf0AAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image431" />
+         id="image2381" />
       <image
          x="0"
          y="0"
@@ -1675,7 +1747,7 @@ QBDEQCORUcB3QAnkZEj0388X4Hw3OUuTGKZpmqYJjjLOMq4yVhl3GU8ZbxlfGX+Z
 RppGmkaaRppGmkaaRppGmkaaRppG1AbG7ZIBO0NCHAAAAABJRU5ErkJggg=="
          height="32"
          preserveAspectRatio="none"
-         id="image433" />
+         id="image2383" />
       <image
          x="0"
          y="0"
@@ -1689,7 +1761,7 @@ YRHpWRoIXuHmdKULLCRFzGkIu0Io4On0oDudYZdIVxjD/kLoM76dXrCIdImc1rBP
 2cGfAwrYM2ygAAUoQAEK+CHgA6lvSk97Q2LCAAAAAElFTkSuQmCC"
          height="32"
          preserveAspectRatio="none"
-         id="image435" />
+         id="image2385" />
       <image
          x="0"
          y="0"
@@ -1701,7 +1773,7 @@ IRQFQeGyK8ASLMH8MsH++/G1cB/DWdh8Wqv15Df3PPLMX155/7wUAAAAAAAAAAAA
 AAAAAADANcABDP6RgTI0q7QAAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image437" />
+         id="image2387" />
       <image
          x="0"
          y="0"
@@ -1713,7 +1785,7 @@ IBQD0WBn7wiO4AB2H3T/fUxtI4rlBa7Ok6R52XDhumuuuuKyS3rYfnAKAAAAAAAA
 AAAAAAAAAAAAAPAVsACP6ZmBg2qKHgAAAABJRU5ErkJggg=="
          height="32"
          preserveAspectRatio="none"
-         id="image439" />
+         id="image2389" />
       <image
          x="0"
          y="0"
@@ -1728,7 +1800,7 @@ JU4FZK2EGtrmdzA1j9BLbMxjUmVNAfoMDXTMI8bmIboJWSTKniKq5hF6iS765neh
 RK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image441" />
+         id="image2391" />
       <image
          x="0"
          y="0"
@@ -1740,7 +1812,7 @@ UBTF0CY4PCOwAQPgfgL778MA9fcKXpNjCvCWaaRppGmkaaRppGmkaaRppGmkaaRp
 pPGUscq4y7jKOMs4ytjL2MqmaZqmn/cB5OOaAcaws0wAAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image443" />
+         id="image2393" />
       <image
          x="0"
          y="0"
@@ -1755,7 +1827,7 @@ rz/Xs4/sU551e2XgpG3XwqlYz16rXNEBXtp2qVUciUQikYjyBoYpTmGwDstKAAAA
 AElFTkSuQmCC"
          height="32"
          preserveAspectRatio="none"
-         id="image445" />
+         id="image2395" />
       <path
          fill="#96dbbc"
          d="m 296.4132,-145.9658 h 296 v 20.5 q 0,3 -3,3 h -290 q -3,0 -3,-3 z"
@@ -1763,7 +1835,7 @@ AElFTkSuQmCC"
          transform="translate(-283.4132,180.4658)"
          stroke="none"
          image-rendering="auto"
-         id="path447" />
+         id="path2397" />
       <path
          fill="url(#linearGradient9)"
          d="m 296.4132,-164.4658 q 0,-3 3,-3 h 290 q 3,0 3,3 v 19.5 h -296 z"
@@ -1771,7 +1843,7 @@ AElFTkSuQmCC"
          transform="translate(-283.4132,180.4658)"
          stroke="none"
          image-rendering="auto"
-         id="path449"
+         id="path2399"
          style="fill:url(#linearGradient9)" />
     </g>
     <g
@@ -1781,19 +1853,19 @@ AElFTkSuQmCC"
        shape-rendering="geometricPrecision"
        transform="translate(435,280)"
        stroke="#effaf5"
-       id="g457">
+       id="g2407">
       <path
          fill="none"
          d="m 298.4132,-164.4658 q 0,-1 1,-1 h 290 q 1,0 1,1 v 39 q 0,1 -1,1 h -290 q -1,0 -1,-1 z"
          clip-path="url(#clipPath2)"
-         id="path453" />
+         id="path2403" />
       <path
          fill="none"
          d="m 298.4132,-164.4658 q 0,-1 1,-1 h 290 q 1,0 1,1 v 39 q 0,1 -1,1 h -290 q -1,0 -1,-1 z"
          stroke-width="1"
          clip-path="url(#clipPath2)"
          stroke="#96dbbc"
-         id="path455" />
+         id="path2405" />
     </g>
     <g
        text-rendering="geometricPrecision"
@@ -1802,21 +1874,21 @@ AElFTkSuQmCC"
        font-family="sans-serif"
        transform="translate(435,280)"
        stroke-linecap="butt"
-       id="g461">
+       id="g2411">
       <text
          x="411.47769"
          xml:space="preserve"
          y="-140.43069"
          clip-path="url(#clipPath2)"
          stroke="none"
-         id="text459">Application</text>
+         id="text2409">Application</text>
     </g>
     <g
        text-rendering="geometricPrecision"
        shape-rendering="geometricPrecision"
        transform="translate(718.4132,144.5342)"
        image-rendering="optimizeQuality"
-       id="g483">
+       id="g2433">
       <image
          x="0"
          y="0"
@@ -1829,7 +1901,7 @@ mxO+lnt5lCd5rjAFBdiesy+jhDPsIq/yVmEKzj+I8uZsf4gSfpePSlNQgB/PZ+PN
 OTvbMPBZaYrvAnwkzu8CLuACLuACqQIvLydGa31Kxf0AAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image463" />
+         id="image2413" />
       <image
          x="0"
          y="0"
@@ -1841,7 +1913,7 @@ QBDEQCORUcB3QAnkZEj0388X4Hw3OUuTGKZpmqYJjjLOMq4yVhl3GU8ZbxlfGX+Z
 RppGmkaaRppGmkaaRppGmkaaRppG1AbG7ZIBO0NCHAAAAABJRU5ErkJggg=="
          height="32"
          preserveAspectRatio="none"
-         id="image465" />
+         id="image2415" />
       <image
          x="0"
          y="0"
@@ -1855,7 +1927,7 @@ YRHpWRoIXuHmdKULLCRFzGkIu0Io4On0oDudYZdIVxjD/kLoM76dXrCIdImc1rBP
 2cGfAwrYM2ygAAUoQAEK+CHgA6lvSk97Q2LCAAAAAElFTkSuQmCC"
          height="32"
          preserveAspectRatio="none"
-         id="image467" />
+         id="image2417" />
       <image
          x="0"
          y="0"
@@ -1867,7 +1939,7 @@ IRQFQeGyK8ASLMH8MsH++/G1cB/DWdh8Wqv15Df3PPLMX155/7wUAAAAAAAAAAAA
 AAAAAADANcABDP6RgTI0q7QAAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image469" />
+         id="image2419" />
       <image
          x="0"
          y="0"
@@ -1879,7 +1951,7 @@ IBQD0WBn7wiO4AB2H3T/fUxtI4rlBa7Ok6R52XDhumuuuuKyS3rYfnAKAAAAAAAA
 AAAAAAAAAAAAAPAVsACP6ZmBg2qKHgAAAABJRU5ErkJggg=="
          height="32"
          preserveAspectRatio="none"
-         id="image471" />
+         id="image2421" />
       <image
          x="0"
          y="0"
@@ -1894,7 +1966,7 @@ JU4FZK2EGtrmdzA1j9BLbMxjUmVNAfoMDXTMI8bmIboJWSTKniKq5hF6iS765neh
 RK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image473" />
+         id="image2423" />
       <image
          x="0"
          y="0"
@@ -1906,7 +1978,7 @@ UBTF0CY4PCOwAQPgfgL778MA9fcKXpNjCvCWaaRppGmkaaRppGmkaaRppGmkaaRp
 pPGUscq4y7jKOMs4ytjL2MqmaZqmn/cB5OOaAcaws0wAAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image475" />
+         id="image2425" />
       <image
          x="0"
          y="0"
@@ -1921,15 +1993,15 @@ rz/Xs4/sU551e2XgpG3XwqlYz16rXNEBXtp2qVUciUQikYjyBoYpTmGwDstKAAAA
 AElFTkSuQmCC"
          height="32"
          preserveAspectRatio="none"
-         id="image477" />
+         id="image2427" />
       <path
-         fill="#b8d42e"
+         fill="#8fa622"
          d="m 296.4132,-100.9658 h 296 v 20.5 q 0,3 -3,3 h -290 q -3,0 -3,-3 z"
          clip-path="url(#clipPath2)"
          transform="translate(-283.4132,135.4658)"
          stroke="none"
          image-rendering="auto"
-         id="path479" />
+         id="path2429" />
       <path
          fill="url(#linearGradient10)"
          d="m 296.4132,-119.4658 q 0,-3 3,-3 h 290 q 3,0 3,3 v 19.5 h -296 z"
@@ -1937,29 +2009,29 @@ AElFTkSuQmCC"
          transform="translate(-283.4132,135.4658)"
          stroke="none"
          image-rendering="auto"
-         id="path481"
+         id="path2431"
          style="fill:url(#linearGradient10)" />
     </g>
     <g
-       fill="#f4f9e0"
+       fill="#eef2de"
        text-rendering="geometricPrecision"
        stroke-width="2"
        shape-rendering="geometricPrecision"
        transform="translate(435,280)"
-       stroke="#f4f9e0"
-       id="g489">
+       stroke="#eef2de"
+       id="g2439">
       <path
          fill="none"
          d="m 298.4132,-119.4658 q 0,-1 1,-1 h 290 q 1,0 1,1 v 39 q 0,1 -1,1 h -290 q -1,0 -1,-1 z"
          clip-path="url(#clipPath2)"
-         id="path485" />
+         id="path2435" />
       <path
          fill="none"
          d="m 298.4132,-119.4658 q 0,-1 1,-1 h 290 q 1,0 1,1 v 39 q 0,1 -1,1 h -290 q -1,0 -1,-1 z"
          stroke-width="1"
          clip-path="url(#clipPath2)"
-         stroke="#b8d42e"
-         id="path487" />
+         stroke="#8fa622"
+         id="path2437" />
     </g>
     <g
        text-rendering="geometricPrecision"
@@ -1968,21 +2040,21 @@ AElFTkSuQmCC"
        font-family="sans-serif"
        transform="translate(435,280)"
        stroke-linecap="butt"
-       id="g493">
+       id="g2443">
       <text
          x="420.1232"
          xml:space="preserve"
          y="-95.430702"
          clip-path="url(#clipPath2)"
          stroke="none"
-         id="text491">Network</text>
+         id="text2441">Network</text>
     </g>
     <g
        text-rendering="geometricPrecision"
        shape-rendering="geometricPrecision"
        transform="translate(718.4132,189.5342)"
        image-rendering="optimizeQuality"
-       id="g515">
+       id="g2465">
       <image
          x="0"
          y="0"
@@ -1995,7 +2067,7 @@ mxO+lnt5lCd5rjAFBdiesy+jhDPsIq/yVmEKzj+I8uZsf4gSfpePSlNQgB/PZ+PN
 OTvbMPBZaYrvAnwkzu8CLuACLuACqQIvLydGa31Kxf0AAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image495" />
+         id="image2445" />
       <image
          x="0"
          y="0"
@@ -2007,7 +2079,7 @@ QBDEQCORUcB3QAnkZEj0388X4Hw3OUuTGKZpmqYJjjLOMq4yVhl3GU8ZbxlfGX+Z
 RppGmkaaRppGmkaaRppGmkaaRppG1AbG7ZIBO0NCHAAAAABJRU5ErkJggg=="
          height="32"
          preserveAspectRatio="none"
-         id="image497" />
+         id="image2447" />
       <image
          x="0"
          y="0"
@@ -2021,7 +2093,7 @@ YRHpWRoIXuHmdKULLCRFzGkIu0Io4On0oDudYZdIVxjD/kLoM76dXrCIdImc1rBP
 2cGfAwrYM2ygAAUoQAEK+CHgA6lvSk97Q2LCAAAAAElFTkSuQmCC"
          height="32"
          preserveAspectRatio="none"
-         id="image499" />
+         id="image2449" />
       <image
          x="0"
          y="0"
@@ -2033,7 +2105,7 @@ IRQFQeGyK8ASLMH8MsH++/G1cB/DWdh8Wqv15Df3PPLMX155/7wUAAAAAAAAAAAA
 AAAAAADANcABDP6RgTI0q7QAAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image501" />
+         id="image2451" />
       <image
          x="0"
          y="0"
@@ -2045,7 +2117,7 @@ IBQD0WBn7wiO4AB2H3T/fUxtI4rlBa7Ok6R52XDhumuuuuKyS3rYfnAKAAAAAAAA
 AAAAAAAAAAAAAPAVsACP6ZmBg2qKHgAAAABJRU5ErkJggg=="
          height="32"
          preserveAspectRatio="none"
-         id="image503" />
+         id="image2453" />
       <image
          x="0"
          y="0"
@@ -2060,7 +2132,7 @@ JU4FZK2EGtrmdzA1j9BLbMxjUmVNAfoMDXTMI8bmIboJWSTKniKq5hF6iS765neh
 RK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image505" />
+         id="image2455" />
       <image
          x="0"
          y="0"
@@ -2072,7 +2144,7 @@ UBTF0CY4PCOwAQPgfgL778MA9fcKXpNjCvCWaaRppGmkaaRppGmkaaRppGmkaaRp
 pPGUscq4y7jKOMs4ytjL2MqmaZqmn/cB5OOaAcaws0wAAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image507" />
+         id="image2457" />
       <image
          x="0"
          y="0"
@@ -2087,15 +2159,15 @@ rz/Xs4/sU551e2XgpG3XwqlYz16rXNEBXtp2qVUciUQikYjyBoYpTmGwDstKAAAA
 AElFTkSuQmCC"
          height="32"
          preserveAspectRatio="none"
-         id="image509" />
+         id="image2459" />
       <path
-         fill="#e5be2c"
+         fill="#b8d42e"
          d="m 296.4132,-55.9658 h 296 v 20.5 q 0,3 -3,3 h -290 q -3,0 -3,-3 z"
          clip-path="url(#clipPath2)"
          transform="translate(-283.4132,90.4658)"
          stroke="none"
          image-rendering="auto"
-         id="path511" />
+         id="path2461" />
       <path
          fill="url(#linearGradient11)"
          d="m 296.4132,-74.4658 q 0,-3 3,-3 h 290 q 3,0 3,3 v 19.5 h -296 z"
@@ -2103,29 +2175,29 @@ AElFTkSuQmCC"
          transform="translate(-283.4132,90.4658)"
          stroke="none"
          image-rendering="auto"
-         id="path513"
+         id="path2463"
          style="fill:url(#linearGradient11)" />
     </g>
     <g
-       fill="#fbf5df"
+       fill="#f4f9e0"
        text-rendering="geometricPrecision"
        stroke-width="2"
        shape-rendering="geometricPrecision"
        transform="translate(435,280)"
-       stroke="#fbf5df"
-       id="g521">
+       stroke="#f4f9e0"
+       id="g2471">
       <path
          fill="none"
          d="m 298.4132,-74.4658 q 0,-1 1,-1 h 290 q 1,0 1,1 v 39 q 0,1 -1,1 h -290 q -1,0 -1,-1 z"
          clip-path="url(#clipPath2)"
-         id="path517" />
+         id="path2467" />
       <path
          fill="none"
          d="m 298.4132,-74.4658 q 0,-1 1,-1 h 290 q 1,0 1,1 v 39 q 0,1 -1,1 h -290 q -1,0 -1,-1 z"
          stroke-width="1"
          clip-path="url(#clipPath2)"
-         stroke="#e5be2c"
-         id="path519" />
+         stroke="#b8d42e"
+         id="path2469" />
     </g>
     <g
        text-rendering="geometricPrecision"
@@ -2134,21 +2206,21 @@ AElFTkSuQmCC"
        font-family="sans-serif"
        transform="translate(435,280)"
        stroke-linecap="butt"
-       id="g525">
+       id="g2475">
       <text
-         x="416.9855"
+         x="420.10559"
          xml:space="preserve"
          y="-50.430698"
          clip-path="url(#clipPath2)"
          stroke="none"
-         id="text523">Data Link</text>
+         id="text2473">Gateway</text>
     </g>
     <g
        text-rendering="geometricPrecision"
        shape-rendering="geometricPrecision"
        transform="translate(718.4132,234.5342)"
        image-rendering="optimizeQuality"
-       id="g547">
+       id="g2497">
       <image
          x="0"
          y="0"
@@ -2161,7 +2233,7 @@ mxO+lnt5lCd5rjAFBdiesy+jhDPsIq/yVmEKzj+I8uZsf4gSfpePSlNQgB/PZ+PN
 OTvbMPBZaYrvAnwkzu8CLuACLuACqQIvLydGa31Kxf0AAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image527" />
+         id="image2477" />
       <image
          x="0"
          y="0"
@@ -2173,7 +2245,7 @@ QBDEQCORUcB3QAnkZEj0388X4Hw3OUuTGKZpmqYJjjLOMq4yVhl3GU8ZbxlfGX+Z
 RppGmkaaRppGmkaaRppGmkaaRppG1AbG7ZIBO0NCHAAAAABJRU5ErkJggg=="
          height="32"
          preserveAspectRatio="none"
-         id="image529" />
+         id="image2479" />
       <image
          x="0"
          y="0"
@@ -2187,7 +2259,7 @@ YRHpWRoIXuHmdKULLCRFzGkIu0Io4On0oDudYZdIVxjD/kLoM76dXrCIdImc1rBP
 2cGfAwrYM2ygAAUoQAEK+CHgA6lvSk97Q2LCAAAAAElFTkSuQmCC"
          height="32"
          preserveAspectRatio="none"
-         id="image531" />
+         id="image2481" />
       <image
          x="0"
          y="0"
@@ -2199,7 +2271,7 @@ IRQFQeGyK8ASLMH8MsH++/G1cB/DWdh8Wqv15Df3PPLMX155/7wUAAAAAAAAAAAA
 AAAAAADANcABDP6RgTI0q7QAAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image533" />
+         id="image2483" />
       <image
          x="0"
          y="0"
@@ -2211,7 +2283,7 @@ IBQD0WBn7wiO4AB2H3T/fUxtI4rlBa7Ok6R52XDhumuuuuKyS3rYfnAKAAAAAAAA
 AAAAAAAAAAAAAPAVsACP6ZmBg2qKHgAAAABJRU5ErkJggg=="
          height="32"
          preserveAspectRatio="none"
-         id="image535" />
+         id="image2485" />
       <image
          x="0"
          y="0"
@@ -2226,7 +2298,7 @@ JU4FZK2EGtrmdzA1j9BLbMxjUmVNAfoMDXTMI8bmIboJWSTKniKq5hF6iS765neh
 RK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image537" />
+         id="image2487" />
       <image
          x="0"
          y="0"
@@ -2238,7 +2310,7 @@ UBTF0CY4PCOwAQPgfgL778MA9fcKXpNjCvCWaaRppGmkaaRppGmkaaRppGmkaaRp
 pPGUscq4y7jKOMs4ytjL2MqmaZqmn/cB5OOaAcaws0wAAAAASUVORK5CYII="
          height="32"
          preserveAspectRatio="none"
-         id="image539" />
+         id="image2489" />
       <image
          x="0"
          y="0"
@@ -2253,15 +2325,15 @@ rz/Xs4/sU551e2XgpG3XwqlYz16rXNEBXtp2qVUciUQikYjyBoYpTmGwDstKAAAA
 AElFTkSuQmCC"
          height="32"
          preserveAspectRatio="none"
-         id="image541" />
+         id="image2491" />
       <path
-         fill="#e18905"
+         fill="#e5be2c"
          d="m 296.4132,-10.9658 h 296 v 20.5 q 0,3 -3,3 h -290 q -3,0 -3,-3 z"
          clip-path="url(#clipPath2)"
          transform="translate(-283.4132,45.4658)"
          stroke="none"
          image-rendering="auto"
-         id="path543" />
+         id="path2493" />
       <path
          fill="url(#linearGradient12)"
          d="m 296.4132,-29.4658 q 0,-3 3,-3 h 290 q 3,0 3,3 v 19.5 h -296 z"
@@ -2269,29 +2341,29 @@ AElFTkSuQmCC"
          transform="translate(-283.4132,45.4658)"
          stroke="none"
          image-rendering="auto"
-         id="path545"
+         id="path2495"
          style="fill:url(#linearGradient12)" />
     </g>
     <g
-       fill="#fbedda"
+       fill="#fbf5df"
        text-rendering="geometricPrecision"
        stroke-width="2"
        shape-rendering="geometricPrecision"
        transform="translate(435,280)"
-       stroke="#fbedda"
-       id="g553">
+       stroke="#fbf5df"
+       id="g2503">
       <path
          fill="none"
          d="m 298.4132,-29.4658 q 0,-1 1,-1 h 290 q 1,0 1,1 v 39 q 0,1 -1,1 h -290 q -1,0 -1,-1 z"
          clip-path="url(#clipPath2)"
-         id="path549" />
+         id="path2499" />
       <path
          fill="none"
          d="m 298.4132,-29.4658 q 0,-1 1,-1 h 290 q 1,0 1,1 v 39 q 0,1 -1,1 h -290 q -1,0 -1,-1 z"
          stroke-width="1"
          clip-path="url(#clipPath2)"
-         stroke="#e18905"
-         id="path551" />
+         stroke="#e5be2c"
+         id="path2501" />
     </g>
     <g
        text-rendering="geometricPrecision"
@@ -2300,14 +2372,180 @@ AElFTkSuQmCC"
        font-family="sans-serif"
        transform="translate(435,280)"
        stroke-linecap="butt"
-       id="g557">
+       id="g2507">
       <text
-         x="421.3244"
+         x="416.9855"
          xml:space="preserve"
          y="-5.4306998"
          clip-path="url(#clipPath2)"
          stroke="none"
-         id="text555">Physical</text>
+         id="text2505">Data Link</text>
+    </g>
+    <g
+       text-rendering="geometricPrecision"
+       shape-rendering="geometricPrecision"
+       transform="translate(718.4132,279.5342)"
+       image-rendering="optimizeQuality"
+       id="g2529">
+      <image
+         x="0"
+         y="0"
+         clip-path="url(#clipPath47)"
+         width="32"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAs0lEQVR4Xu2SSwuB
+URRFj0fySFJixICYGFHMFGWg/P//Y68uZeiez3CvWtOz9zn3RhhjjDH/pZWwMQxp
+y47sJmwEwQzpyb4cylGlaT7hBI/lVM7k/O3iR1Nwdk5O+CTKoJXcyK3cVZiC7Tk7
+mxO+lnt5lCd5rjAFBdiesy+jhDPsIq/yVmEKzj+I8uZsf4gSfpePSlNQgB/PZ+PN
+OTvbMPBZaYrvAnwkzu8CLuACLuACqQIvLydGa31Kxf0AAAAASUVORK5CYII="
+         height="32"
+         preserveAspectRatio="none"
+         id="image2509" />
+      <image
+         x="0"
+         y="0"
+         transform="matrix(8.25,0,0,1,32,0)"
+         clip-path="url(#clipPath48)"
+         width="32"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAUklEQVR4Xu3IsQ2A
+QBDEQCORUcB3QAnkZEj0388X4Hw3OUuTGKZpmqYJjjLOMq4yVhl3GU8ZbxlfGX+Z
+RppGmkaaRppGmkaaRppGmkaaRppG1AbG7ZIBO0NCHAAAAABJRU5ErkJggg=="
+         height="32"
+         preserveAspectRatio="none"
+         id="image2511" />
+      <image
+         x="0"
+         y="0"
+         transform="translate(296)"
+         clip-path="url(#clipPath49)"
+         width="32"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAArklEQVR4Xu3SuQoC
+QRCE4fK+UFFWTTTwDIyEFRMFVwwUff/3sYYOjLtdjKrgy396BtA0TdM0oBJU2upB
+NaqihJheQJfa1MQ3JLyZw5QmlNGI+rCQdJHwJXZOW1rRAhY0oBbsEqGdnI50oD0t
+YRHpWRoIXuHmdKULLCRFzGkIu0Io4On0oDudYZdIVxjD/kLoM76dXrCIdImc1rBP
+2cGfAwrYM2ygAAUoQAEK+CHgA6lvSk97Q2LCAAAAAElFTkSuQmCC"
+         height="32"
+         preserveAspectRatio="none"
+         id="image2513" />
+      <image
+         x="0"
+         y="0"
+         transform="matrix(1,0,0,0.4062,0,32)"
+         clip-path="url(#clipPath50)"
+         width="32"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAARElEQVR4Xu3OsQkA
+IRQFQeGyK8ASLMH8MsH++/G1cB/DWdh8Wqv15Df3PPLMX155/7wUAAAAAAAAAAAA
+AAAAAADANcABDP6RgTI0q7QAAAAASUVORK5CYII="
+         height="32"
+         preserveAspectRatio="none"
+         id="image2515" />
+      <image
+         x="0"
+         y="0"
+         transform="matrix(1,0,0,0.4062,296,32)"
+         clip-path="url(#clipPath51)"
+         width="32"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAASUlEQVR4Xu3OsQkA
+IBQD0WBn7wiO4AB2H3T/fUxtI4rlBa7Ok6R52XDhumuuuuKyS3rYfnAKAAAAAAAA
+AAAAAAAAAAAAAPAVsACP6ZmBg2qKHgAAAABJRU5ErkJggg=="
+         height="32"
+         preserveAspectRatio="none"
+         id="image2517" />
+      <image
+         x="0"
+         y="0"
+         transform="translate(0,45)"
+         clip-path="url(#clipPath52)"
+         width="32"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAvElEQVR4Xu3TSwtB
+URSG4eWWSxK5jBgQBkaKTCikEP///3i/Vub7bAbK+uqZv+2zjlneKmhhhCV2OOOO
+Z0FZi4AIiIAIiICfCRhiji2OuOFRUNYU0MQAM6xxwAVX85BUWSujjh4mWJm/wt78
+JU4FZK2EGtrmdzA1j9BLbMxjUmVNAfoMDXTMI8bmIboJWSTKniKq5hF6iS765neh
+40z10d4voc+hm1CMjlN/SKqvTCE6TFFQEbFYLBb7870AeJpKRMlkevkAAAAASUVO
+RK5CYII="
+         height="32"
+         preserveAspectRatio="none"
+         id="image2519" />
+      <image
+         x="0"
+         y="0"
+         transform="matrix(8.25,0,0,1,32,45)"
+         clip-path="url(#clipPath53)"
+         width="32"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAU0lEQVR4Xu3IoQ2A
+UBTF0CY4PCOwAQPgfgL778MA9fcKXpNjCvCWaaRppGmkaaRppGmkaaRppGmkaaRp
+pPGUscq4y7jKOMs4ytjL2MqmaZqmn/cB5OOaAcaws0wAAAAASUVORK5CYII="
+         height="32"
+         preserveAspectRatio="none"
+         id="image2521" />
+      <image
+         x="0"
+         y="0"
+         transform="translate(296,45)"
+         clip-path="url(#clipPath54)"
+         width="32"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAwElEQVR4Xu3SuwoC
+MRCF4VHxLgpeKi0CamElqJWFuwgi6vu/j/9hC8FGJms5B742Z5KMmdnL6Yk7Spyw
+wRx9NC0j3wW/xAAxQAwQA8QAfx9AB3o8cMMFB6wxsxoD6DYeKr/ijD0SpuhZ5gCl
+Q2HVzVV+xA5LTNBBwzKif/RQsW6u8oQFhmhb5gBbBy2c/jxhZVX5GF20LDM6xEMb
+rz/Xs4/sU551e2XgpG3XwqlYz16rXNEBXtp2qVUciUQikYjyBoYpTmGwDstKAAAA
+AElFTkSuQmCC"
+         height="32"
+         preserveAspectRatio="none"
+         id="image2523" />
+      <path
+         fill="#e18905"
+         d="m 296.4132,34.0342 h 296 v 20.5 q 0,3 -3,3 h -290 q -3,0 -3,-3 z"
+         clip-path="url(#clipPath2)"
+         transform="translate(-283.4132,0.4658)"
+         stroke="none"
+         image-rendering="auto"
+         id="path2525" />
+      <path
+         fill="url(#linearGradient13)"
+         d="m 296.4132,15.5342 q 0,-3 3,-3 h 290 q 3,0 3,3 v 19.5 h -296 z"
+         clip-path="url(#clipPath2)"
+         transform="translate(-283.4132,0.4658)"
+         stroke="none"
+         image-rendering="auto"
+         id="path2527"
+         style="fill:url(#linearGradient13)" />
+    </g>
+    <g
+       fill="#fbedda"
+       text-rendering="geometricPrecision"
+       stroke-width="2"
+       shape-rendering="geometricPrecision"
+       transform="translate(435,280)"
+       stroke="#fbedda"
+       id="g2535">
+      <path
+         fill="none"
+         d="m 298.4132,15.5342 q 0,-1 1,-1 h 290 q 1,0 1,1 v 39 q 0,1 -1,1 h -290 q -1,0 -1,-1 z"
+         clip-path="url(#clipPath2)"
+         id="path2531" />
+      <path
+         fill="none"
+         d="m 298.4132,15.5342 q 0,-1 1,-1 h 290 q 1,0 1,1 v 39 q 0,1 -1,1 h -290 q -1,0 -1,-1 z"
+         stroke-width="1"
+         clip-path="url(#clipPath2)"
+         stroke="#e18905"
+         id="path2533" />
+    </g>
+    <g
+       text-rendering="geometricPrecision"
+       stroke-miterlimit="1.45"
+       shape-rendering="geometricPrecision"
+       font-family="sans-serif"
+       transform="translate(435,280)"
+       stroke-linecap="butt"
+       id="g2539">
+      <text
+         x="421.3244"
+         xml:space="preserve"
+         y="39.569302"
+         clip-path="url(#clipPath2)"
+         stroke="none"
+         id="text2537">Physical</text>
     </g>
   </g>
 </svg>
