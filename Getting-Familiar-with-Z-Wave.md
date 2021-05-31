@@ -4,15 +4,18 @@ Z-Wave network is formed of a set of devices (nodes) configured to communicate w
 Z-Wave as such is a radio based communication protocol between automation devices (nodes) in common network. Node devices talk to each other using Z-Wave commands defined as part of this protocol's specification. Commands exchanged between nodes (here in the library referred as core commands) should be explicitly distinguished from Serial API commands, these ones are designed to be a serial communication level between Z-Wave dongle and host PC as described below. This library is dedicated for PC based controller applications using Java runtime environment and dongle hardware as a gateway to Z-Wave network. It doesn't provide rich controller functionality, just an integration layer which could be useful for automation systems like OpenHAB or similar.
 
 ## Z-Wave (Core) API vs Serial API
-When reading less or more official documentation, or checking on some open source projects code, it can be easily overlooked that Serial API command is something completely different than commands designed for nodes conversations. In practice, Z-Wave network can exist without Serial API, integrated controllers with their paired slave devices can communicate over radio frequencies using core Z-Wave commands only (JWaveZ abstracts it in jwavez-core module). When it comes to involve self-developed or another 3rd party PC application, it’s necessary to involve a kind of gateway between the application and Z-Wave network. The gateway takes a form of dongle device mentioned before, and here is where Serial API becomes unavoidable, it defines communication on serial RxTx level. Serial API specifies frame structure exchanged between host PC and dongle. In particular serial data frame (SOF) carries serial commands from host to dongle or opposite direction. Some of the serial commands are actions to be executed on the dongle device itself, while others are used to wrap Z-Wave node commands to be passed from PC application to a node on network, or opposite direction. Similarly like lower level OSI stack protocols wrap other protocols of higher level.
+When reading less or more official documentation, or checking on some open source code, it can be easily overlooked that Serial API command is a different abstraction layer than actual Z-Wave network commands, only the latter is a core of communication layer for nodes on the network. In practice, Z-Wave network can exist without Serial API, integrated controllers with their paired slave devices can communicate over radio frequencies using core Z-Wave commands only (JWaveZ abstracts it in jwavez-core module). When it comes to involve self-developed or another 3rd party PC application, it’s necessary to involve a kind of gateway between the host application and Z-Wave network. The gateway takes a form of dongle device mentioned before, and here is where Serial API becomes unavoidable, it defines serial RxTx communication level. Serial API specifies frame structure exchanged between host PC and dongle. In particular serial data frame (SOF) carries serial commands from host to dongle or opposite direction. Some of the serial commands are actions to be executed on the dongle device itself, while others are used to wrap Z-Wave node commands to be passed from PC application to a node on network or opposite direction. Similarly like lower level OSI stack protocols wrap other protocols of higher level.
 
-Below is serial data frame with serial command involving dongle only
+Below is visualisation of a SOF frame with a serial command carrying action instructions internal to dongle device only.
+
 [[images/serial-api-sof-dongle.svg]]
 
-Next is serial data frame with ‘Send Data’ command wrapping a command to be delivered to a node on network
+Next picture is a SOF frame carrying ‘Send Data’ command, this one instructs dongle to deliver wrapped Z-Wave core command to a node on network
+
 [[images/serial-api-sof-cmd-controlled.svg]]
 
-And below serial frame of ‘Application Command Handler’ command wrapping node command incoming from a device on network
+Last example of a SOF frame carrying  of ‘Application Command Handler’ command from dongle to host application, it wraps Z-Wave core command from a node on network to controller application
+
 [[images/serial-api-sof-cmd-supported.svg]]
 
 ## Serial Communication
