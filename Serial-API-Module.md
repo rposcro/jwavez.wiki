@@ -1,15 +1,19 @@
 ## Introduction
 Although JWaveZ Core Module abstracts the actual Z-Wave network layer, probably Serial API Module is the one where the documentation focus is most important when it comes to development of PC based controller applications. Serial communication is unavoidable channel between Java based application and Z-Wave network. This is where this document is mostly focused on.
 
+It is recommended to get familiar with [[Z-Wave protocol guide|Getting-Familiar-with-Z-Wave]] before continuing further on this guide. Some concepts and terminologies referred in this document are explained there.
+
 ## Terminology
-Before reading further on the document, some terms and ideas need to be introduced and explained.
+Some terms and ideas used for naming concepts and classes in the Serial API Module are introduced and explained in this section.
 
-### Serial Port
-Abstracts hardware serial port where dongle device should be connected to, doubtful is that there is something different than USB port behind it.
+#### Serial Port
+Abstracts hardware serial port where dongle device should be connected to, doubtful is that there is something different than USB port behind it. Covers _Data Link_ layer of the ZOSI model.
 
-### RxTxRouter
-In general implements Z-Wave Serial API communication protocol layer. Provides frame routing logic, ensures every byte of request frame is sent by serial port, but also receives responses, confirmation and error frames. Router doesn't interfere in serial frame payload, ensures serial communication layer only.
+#### RxTxRouter
+Implements Z-Wave Serial API communication protocol layer. Provides frame routing logic, ensures that every byte of request frame is sent by serial port, but also receives responses, confirmation and error frames. Router doesn't interfere in serial frame payload, along with flow controllers ensures _Gateway_ communication layer of the ZOSI model only in the part of frame transportation specification.
 
+#### Flow Controller
+Original Z-Wave Serial API protocol specifies not only frame transportation standard, but also possible frame exchange flows between controller application and dongle device. Depending on task specifics, different exchange flow scenarios are possible, the most typical ones are described in separate section.
 
 ## Frame Data Model
 As a prerequisite for further reading it's useful to understand frame data model and its mutation when package is passed and processed up- and down the communication stream. For many different reasons including performance, memory consumption and eagerness for lightweight code base, JWaveZ provides capability for controllers code to deal with raw data structures as well as with a higher level form of class instances.
