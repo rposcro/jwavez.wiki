@@ -1,4 +1,4 @@
-## Frame Data Mutation
+## Frame Data Model
 As a prerequisite for further reading it's useful to understand frame data model and its mutation when package is passed and processed up- and down the communication stream. For many different reasons including performance, memory consumption and eagerness for lightweight code base, JWaveZ provides capability for controllers code to deal with raw data structures as well as with a higher level form of class instances.
 In very low level basics all the serial communication utilises well known java.io streams, meaning byte after byte is read or written. Therefore serial router code operates on frame data cached in byte arrays (byte[])
 
@@ -10,10 +10,11 @@ The picture below presents frame data mutation when a command is sent from appli
 The flow starts when host application prepares Z-Wave controlled command for sending, the core JWaveZ library offers handy command frame builders to hide details of their bytes representation (details will follow in next sections). Next, the controlled command data is wrapped with serial API request instance, this one holds transmission information as well as frame raw data in a form of ByteBuffer structure. The ByteBuffer class is thought to be enhanced in the future to enable re-usage of underlying byte array. Serial request instance is further passed via flow controller to serial RxTx router logic. On the router level, raw data from the byte buffer are extracted and sent to serial port via OutputStream.
 
 ### Data Receiving
-The picture below presents frame data mutation when a command data is received from dongle, and is moved up the application structure
+The picture below presents frame data mutation when frame is received from dongle, and is moved up the application structure
 
 [[images/serial-api-data-mutation-rx.svg]]
 
+java.io.InputStream is used on the lowest level of the serial port library. When frame is collected and received by router, it places it in a singleton ViewBuffer instance. For reasons mentioned earlier in the document, the buffer is to be understood as read only buffer. Depending on whether received frame is response or callback frame, the router calls corresponding handler action. It is up to application developers to decide about further buffer mutation or to work on raw byte data. When interpretation is necessary, data in ViewBuffer is parsed, interpreted and converted into ZWaveResponse or ZWaveCallback instance on the flow controller level. Next steps up depend on frame type, if this is callback frame carrying supported Z-Wave command from node to host application, than command payload is extracted from serial frame, parsed, and converted in one of ZWaveSupportedCommand.
 
 ## Controllers
 Actual communication flow is executed by `RxTXRouter`, however for majority of cases it is enough to make use of easier controller approach. There are two controllers currently available:
