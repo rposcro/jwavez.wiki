@@ -13,7 +13,12 @@ Abstracts hardware serial port where dongle device should be connected to, doubt
 Implements Z-Wave Serial API communication protocol layer. Provides frame routing logic, ensures that every byte of request frame is sent by serial port, but also receives responses, confirmation and error frames. Router doesn't interfere in serial frame payload, along with flow controllers ensures _Gateway_ communication layer of the ZOSI model only in the part of frame transportation specification.
 
 #### Flow Controller
-Original Z-Wave Serial API protocol specifies not only frame transportation standard, but also possible frame exchange flows between controller application and dongle device. Depending on task specifics, different exchange flow scenarios are possible, the most typical ones are described in separate section.
+Original Z-Wave Serial API protocol specifies not only frame transportation standard, but also possible frame exchange flows between controller application and dongle device. Depending on task specifics, different exchange flow scenarios are possible, the most typical ones are described in separate section. JWaveZ Serial API Module provides different controller implementations to cover most important and key scenarios:
+* `BasicSynchronousFlowController` simple blocking flow controller for single scenario runs.
+* `GeneralAsynchronousFlowController` general purpose flow controller for running communication in backend, not only performs scenarios initiated from host application, but also listens and handles supported commands from network.
+* `AddNodeToNetworkFlowController` specialised flow controller used for adding nodes into network mastered by related dongle device.
+* `RemoveNodeFromNetworkFlowController` specialised flow controller used to remove nodes from network.
+* `SetLearnModeFlowController` another specialised flow controller used to allow connected dongle to be added to another network.
 
 ## Frame Data Model
 As a prerequisite for further reading it's useful to understand frame data model and its mutation when package is passed and processed up- and down the communication stream. For many different reasons including performance, memory consumption and eagerness for lightweight code base, JWaveZ provides capability for controllers code to deal with raw data structures as well as with a higher level form of class instances.
