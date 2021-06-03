@@ -67,6 +67,7 @@ Typical for scenarios where nodes on network send reports, alerts or event notif
 [[images/flow-unsolicited-cbk.svg]]
 
 #### Network Management Flows
+Network management flows include operations like node inclusion to or exclusion from network.
 
 [[images/flow-net-mgmt.svg]]
 
