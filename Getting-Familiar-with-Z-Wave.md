@@ -50,7 +50,7 @@ Serial JWaveZ library covers multiple but not all serial commands, check these p
 `com.rposcro.jwavez.serial.frames.responses`
 `com.rposcro.jwavez.serial.frames.callbacks`
 
-## Application Communication
+## Application Commands
 ### Device Classes
 Devices, aka nodes which make up a Z-Wave application infrastructure, communicate between each other using application commands. The commands are used to build the application layer of Z-Wave infrastructure. There is variety of available functionalities served by devices, Z-Wave specification classifies them by three levels of device classes:
 * **Basic Device Class**
