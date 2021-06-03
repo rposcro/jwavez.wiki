@@ -20,32 +20,27 @@ A kind of OSI model variation can be used here to better illustrate the generic 
 [[images/z-wave-zosi.svg]]
 
 ### Serial Frames
-Z-Wave Serial API is based on four frame kinds i.e. _ACK_, _NAK_, _CAN_ and _SOF_. First three are control frames whose specifics are far beyond the scope of this document, only _SOF_ frame is the one to carry actual serial commands and payloads from host to dongle or opposite direction. Some of the serial commands are actions to be executed on the dongle device itself, while others are used to wrap application commands to be delivered to a node on network or to host application.
+Z-Wave Serial API is based on four frame kinds i.e. _ACK_, _NAK_, _CAN_ and _SOF_. First three are control frames whose specifics are far beyond the scope of this document, only _SOF_ frame is the one to carry actual serial (transportation) commands and payloads from host to dongle or opposite direction. Some of the serial commands are actions to be executed on the dongle device itself, while others are used to wrap application commands to be delivered to a node on network or to host application.
 
-Below is visualisation of a SOF frame with a serial command carrying action instructions internal to dongle device only.
+Below is visualisation of SOF frame with a serial command carrying action instructions internal to dongle device only.
 
 [[images/serial-api-sof-dongle.svg]]
 
-Next picture is a SOF frame carrying ‘Send Data’ command, this one instructs dongle to deliver wrapped Z-Wave core command to a node on network
+Next picture is a SOF frame carrying ‘Send Data’ command, this one instructs dongle to deliver wrapped application command to a node on network
 
 [[images/serial-api-sof-cmd-controlled.svg]]
 
-Last example of a SOF frame carrying  of ‘Application Command Handler’ command from dongle to host application, it wraps Z-Wave core command from a node on network to controller application
+Last example is SOF frame carrying ‘Application Command Handler’ command from dongle to host application, it wraps application command from a node on network to controller application
 
 [[images/serial-api-sof-cmd-supported.svg]]
 
-## Serial Communication
-### Frames
-This is beyond the scope of this document to describe serial API in deep details, however some basic information need to be introduced before usage examples are presented. 
-
-Although not formally defined by z-wave standard, JWaveZ implementation adapts idea of 3 kinds of frames:
+### Frame Exchange
+Although not formally defined by the Z-Wave standard, JWaveZ implementation adapts idea of 3 types of frames:
 * **Request** Sent by scenario initiator (usually host PC application) to dongle device. May wrap instructions for dongle itself or commands to be delivered to other nodes on network.
-* **Response** Frame which is always a response to prior request frame. Usually carries request execution status, often other useful information.
-* **Callback** In some cases action requested takes time to complete, in such scenarios upon receiving request, receiver answers immediately with confirmation response, and only when operation is eventually completed, callback frame is sent to communication originator.
+* **Response** Frame which is always a response to prior request frame. It carries request execution status or confirmation that request was accepted for further processing.
+* **Callback** In some scenarios requested action takes time to complete, in such case upon receiving request, dongle answers immediately with confirmation response, and only when operation is eventually completed, callback frame is sent to the communication originator.
 
-### Serial API Commands
-Note! *Serial API Command* is a concept different than *ZWave Command*, they are commands exchanged between application and dongle over serial communication.
-Depending on action command requested there are some typical communication scenarios possible:
+Depending on action requested there are some typical frame exchange scenarios possible:
 * Host sends request frame to dongle, dongle answers with response frame.
 * Host sends request frame to dongle, dongle answers with response frame, but after requested action is executed, dongle comes back with a callback frame.
 * Dongle sends request frame triggered by communication received from other nodes on network.
@@ -56,26 +51,26 @@ Serial JWaveZ library covers multiple but not all serial commands, check these p
 `com.rposcro.jwavez.serial.frames.callbacks`
 
 ## Application Communication
-### Devices
-Devices, aka nodes which make up a ZWave application infrastructure, communicate between each other using so called Application Commands, they are used for building node communication layer of ZWave infrastructure. There is variety of available functionalities served by devices, ZWave specification classifies them on three levels of device classes:
-* Basic Device Class
-* Generic Device Class
-* Specific Device Class
+### Device Classes
+Devices, aka nodes which make up a Z-Wave application infrastructure, communicate between each other using application commands. The commands are used to build the application layer of Z-Wave infrastructure. There is variety of available functionalities served by devices, Z-Wave specification classifies them by three levels of device classes:
+* **Basic Device Class**
+* **Generic Device Class**
+* **Specific Device Class**
 Depending on class specification, there are obligatory commands and behaviours which have to be handled by a device. Some additional features may be served optionally. Each device class has its own 8-bit numeric code.
 
 ### Commands Classification
-Application commands are classified by different criteria as described below:
+Application commands are classified from three different perspectives as described below:
 
 #### Command Direction
 Looking from a controller's perspective, there are:
-* _Controlled Commands_, which are sent from controller to another node
-* _Supported Commands_, which are delivered from a node on the network to the controller. Considering different communication scenarios, some supported commands are responses to requesting controlled commands, while others are sent upon an event detected by device on the network (for example scene activation command)
+* **Controlled Commands**, which are sent from controller to another node
+* **Supported Commands**, which are delivered from a node on the network to the controller. Considering different communication scenarios, some supported commands are responses to requesting controlled commands, while others are sent upon an event detected by device on the network (for example scene activation command)
 
 #### Command Class
-Command Class classification describes functional area of a set of commands. For example it can be Configuration Command, Colour Switch Command, Binary Switch Command, etc. Each command class has its own 8-bit numeric code.
+Command class describes functional area of a set of commands. For example it can be Configuration Command, Colour Switch Command, Binary Switch Command, etc. Each command class has its own 8-bit numeric code.
 
 #### Command Type
-Command Type introduces more granulity of classification to Command Classes, by itself it defines functional area of a command as well as its direction. For example, Binary Switch Command class version 1 specifies three command types: 
+Command type introduces more granularity to command classes, by itself it defines functional area of a command as well as its direction. For example, Binary Switch Command class version 1 specifies three command types: 
 * Switch Read (controlled command)
 * Switch Set (controller command)
 * Switch Report (supported command)
