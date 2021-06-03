@@ -6,11 +6,21 @@ Z-Wave as such is a radio based communication protocol between automation device
 ## Application and Transportation Layers
 In order to systematise information included in this documentation, some basic terms and ideas need to be introduced at this point. Firstly, let's split all device communication into two logical layers, i.e. **Application Layer** and **Transportation Layer**. Application layer is where **Application Command** is considered, while transportation where wrapping **Transportation Commands** are processed.
 
- Like in well known OSI model, technically communication starts at the application level of sender's solution, next travels down to its transportation layer where it is wrapped in transportation command, transported to same level of destination device where is interpreted and passed to its solution code.
+[[images/z-wave-layers.svg]]
 
-When reading less or more official documentation, or checking on some open source code, it can be easily overlooked that Serial API command is a different abstraction layer than actual Z-Wave application commands, only the latter is the core communication layer for nodes on the network. 
+Like in well known OSI model, communication technically starts at the application level of sender's solution, next travels down to its transportation layer where it is wrapped in transportation command, then transported to same level of destination device where is interpreted and finally passed to its solution code.
 
-In practice, Z-Wave network can exist without Serial API, integrated controllers with their paired slave devices can communicate over radio frequencies using core Z-Wave commands only (JWaveZ abstracts it in jwavez-core module). When it comes to involve self-developed or another 3rd party PC application, it’s necessary to involve a kind of gateway between the host application and Z-Wave network. The gateway takes a form of dongle device mentioned before, and here is where Serial API becomes unavoidable, it defines serial RxTx communication level. Serial API specifies frame structure exchanged between host PC and dongle. In particular serial data frame (SOF) carries serial commands from host to dongle or opposite direction. Some of the serial commands are actions to be executed on the dongle device itself, while others are used to wrap Z-Wave node commands to be passed from PC application to a node on network or opposite direction. Similarly like lower level OSI stack protocols wrap other protocols of higher level.
+## Serial API
+Here, it has to be mentioned that when reading less or more official documentation, or checking on some open source code, it can be easily overlooked that Serial API (Transportation) is a different abstraction layer than actual Z-Wave application commands (Application), only the latter is the core communication mean for nodes on the network. 
+
+In practice, Z-Wave network can exist without Serial API, integrated controllers with their paired slave devices can communicate over radio frequencies using Z-Wave application commands only. When it comes to introduce self-developed or another 3rd party PC application, it’s necessary to involve a kind of gateway between the host application and Z-Wave network. The gateway takes a form of dongle device mentioned before, and here is where Serial API becomes unavoidable, it defines serial RxTx communication layer.
+
+A kind of OSI model variation can be used here to better illustrate the generic idea. The picture below presents _informal_ Z-Wave Open Systems Interconnections Model (ZOSI).
+
+[[images/z-wave-zosi.svg]]
+
+### Serial Frames
+Z-Wave Serial API is based on four frame kinds i.e. _ACK_, _NAK_, _CAN_ and _SOF_. First three are control frames whose specifics are far beyond the scope of this document, only _SOF_ frame is the one to carry actual serial commands and payloads from host to dongle or opposite direction. Some of the serial commands are actions to be executed on the dongle device itself, while others are used to wrap application commands to be delivered to a node on network or to host application.
 
 Below is visualisation of a SOF frame with a serial command carrying action instructions internal to dongle device only.
 
