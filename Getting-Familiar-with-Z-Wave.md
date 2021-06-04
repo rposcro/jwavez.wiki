@@ -1,3 +1,15 @@
+- [Z-Wave Network](#z-wave-network)
+- [Application and Transportation Layers](#application-and-transportation-layers)
+- [Serial API](#serial-api)
+  * [Serial Frames](#serial-frames)
+  * [Frame Exchange](#frame-exchange)
+- [Application Commands](#application-commands)
+  * [Device Classes](#device-classes)
+  * [Commands Classification](#commands-classification)
+    + [Command Direction](#command-direction)
+    + [Command Class](#command-class)
+    + [Command Type](#command-type)
+
 ## Z-Wave Network
 Z-Wave network is formed of a set of devices (nodes) configured to communicate within same Z-Wave domain. At the highest level, devices within the network are categorised as slaves or controllers. Slave category include devices like sensors, buttons, switches, etc., while controllers are the central point of each Z-Wave network holding information about other nodes, know how to route messages, keep network configuration, etc. Controller may be a complex device integrated with user friendly interface like tablets, or so called **dongle**, usually small USB device acting as a gateway between Z-Wave network and host PC running controller application. 
 
