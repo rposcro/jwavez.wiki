@@ -14,5 +14,6 @@ Command line tool to manage ZWave network nodes. Separate documentation page wit
 Just snippets of code to show, test, and check how the code really works. It's doubtful to actively continue development here as the network tool module is taking precendence over it. Possibly to be removed in the future when it becomes too absorbing to keep it up to dated.
 
 ## Wiki Content
-* [[User Guide|User-Guide]]
+* [[Getting Familiar with Z-Wave|Getting-Familiar-with-Z-Wave]]
+* [[Serial API|JWaveZ-Serial-API-Module]]
 * [[Dongle/network administration tool documentation|JWaveZ-CLI-Network-Tool]]
