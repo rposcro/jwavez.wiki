@@ -2,7 +2,7 @@
 Command line shell application for Z-Wave network management.
 
 ## Installation & Run
-There is no actual installation process at the moment, simply localize `jwavez-net-tools.jar` and start the jar.
+There is no actual installation process at the moment, simply find and download `jwavez-net-tools.jar`, next start the jar.
 JWaveZ Shell is default application in the package so the command could be like: 
 
 `java -jar <path_to_jwavez-net-tools.jar>`
@@ -12,7 +12,7 @@ When the application is successfully launched, a prompt should show up:
 `jwavez:>`
 
 ## Commands
-It is always a good idea to start with help: 
+It is always a good idea to start with some help information: 
 
 ````
 jwavez:>help
@@ -146,4 +146,28 @@ Network
       * listen: Enters command listener mode
 ````
 
-### include
+#### include
+Starts a new node inclusion process, dongle is put into listening mode and awaits for a new node to appear. 
+When node inclusion request is detected before timeout occurs, inclusion procedure is continued and the node 
+is added to the network. 
+
+In order to add node to network:
+1. Set dongle into inclusion mode, type: `include`
+2. Start inclusion procedure on the new node to be added (refer to the device users manual)
+
+When the procedure is successfully completed, detailed data about the new node is displayed.
+
+#### exclude
+Starts node exclusion process, dongle starts listening for a node to be removed from the network.
+
+In order to remove node from network:
+1. Set dongle into exclusion mode, type: `exclude`
+2. Start exclusion procedure on the node to be removed (refer to users manual)
+
+#### listen
+This command can be used for network debugging purpose. It enters listening loop, reads incoming commands,
+and displays them in the shell.
+
+#### check nodes
+Checks whether nodes lists stored in repo and dongle match. Additionally, performs simple ping request to 
+each of the nodes.
