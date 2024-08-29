@@ -2,8 +2,9 @@
 Command line shell application for Z-Wave network management.
 
 ## Installation & Run
-There is no actual installation process at the moment, simply find and download `jwavez-net-tools.jar`, next start the jar.
-JWaveZ Shell is default application in the package so the command could be like: 
+There is no actual installation process at the moment, simply find and download
+[jwavez-net-tools-1.3.0.jar](https://github.com/rposcro/jwavez/releases/download/v1.3.0/jwavez-net-tools-1.3.0.jar)
+or newer, next start the jar. JWaveZ Shell is default application in the package so the command could be like: 
 
 `java -jar <path_to_jwavez-net-tools.jar>`
 
